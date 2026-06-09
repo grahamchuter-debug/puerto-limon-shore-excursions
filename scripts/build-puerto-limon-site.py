@@ -10,8 +10,8 @@ SITE = "Puerto Limon Shore Excursion"
 BASE_URL = f"https://{DOMAIN}"
 
 HERO_GRADIENT = (
-    "linear-gradient(135deg, rgba(5, 150, 105, 0.75) 0%, "
-    "rgba(20, 184, 166, 0.65) 50%, rgba(6, 78, 59, 0.55) 100%)"
+    "linear-gradient(135deg, rgba(5, 150, 105, 0.62) 0%, "
+    "rgba(20, 184, 166, 0.52) 50%, rgba(6, 78, 59, 0.48) 100%)"
 )
 
 TOUR_CHECKLIST = [
@@ -336,7 +336,7 @@ HOME_FAQ = [
 # --- Heroes ---
 (ROOT / "partials/hero-home.html").write_text(hero(
     "partials/hero-home.html", eyebrow="Puerto Limon · Costa Rica", image="hero-puerto-limon.png",
-    aria="Costa Rica rainforest canopy and Caribbean coast near Puerto Limon cruise port for shore excursions",
+    aria="Sloth hanging from a tree branch in Costa Rica rainforest on Puerto Limon shore excursion",
     title_html='Puerto Limon Shore<br/><span class="text-cr-300">Excursions</span><br/>from the Cruise Port',
     lead="Sloths, monkeys, rainforest canals, wildlife sanctuaries and national parks — the Costa Rica shore excursions cruise passengers book from Puerto Limon on the Caribbean coast.",
     actions='''<a href="best-puerto-limon-shore-excursions.html" class="btn-primary inline-flex items-center justify-center gap-2 text-white font-semibold px-7 py-3 rounded-full text-sm shadow-xl">View Puerto Limon Excursions</a>
@@ -362,19 +362,19 @@ HERO_PAGES = [
      "One Day in Puerto Limon<br/><span class=\"text-cr-300\">from a Cruise Ship</span>",
      "Sample itineraries for wildlife mornings, Afro-Caribbean lunch, afternoon rainforest and return advice."),
     ("hero-tortuguero.html", "Tortuguero Canals", "Rainforest Waterways", "tortuguero-canals.png",
-     "Tortuguero-style canal boat tour through Costa Rica rainforest near Puerto Limon for cruise shore excursions",
+     "Murky green canal winding through dense tropical rainforest at Tortuguero National Park on Puerto Limon shore excursion",
      "Tortuguero Canals<br/><span class=\"text-cr-300\">from Puerto Limon</span>",
      "Boat safari through jungle waterways — monkeys, birds, caimans and lush canal scenery on Costa Rica's Caribbean side."),
     ("hero-sloth.html", "Sloth Sanctuary", "Wildlife Up Close", "sloth-sanctuary.png",
-     "Sloth sanctuary with rescued wildlife on shore excursion from Puerto Limon Costa Rica cruise port",
+     "Two-toed sloth hanging from a mossy tree branch in the lush green rainforest of a Sloth Sanctuary near Puerto Limon, Costa Rica",
      "Sloth Sanctuary<br/><span class=\"text-cr-300\">Shore Excursion</span>",
      "Family-friendly sanctuary visits with sloths, monkeys and rescued rainforest animals — easy logistics from the cruise terminal."),
     ("hero-veragua.html", "Veragua Rainforest", "Canopy &amp; Trails", "veragua-rainforest.png",
-     "Veragua Rainforest aerial tram and hiking trails on shore excursion from Puerto Limon Costa Rica cruise port",
+     "Three-toed sloth hanging from a tree branch in the lush green canopy of Veragua Rainforest on Puerto Limon shore excursion",
      "Veragua Rainforest<br/><span class=\"text-cr-300\">Shore Excursion</span>",
      "Aerial tram, waterfall trails and wildlife exhibits in a private rainforest reserve — Costa Rica's Caribbean biodiversity up close."),
     ("hero-cahuita.html", "Cahuita National Park", "Coastal Rainforest", "cahuita-national-park.png",
-     "Cahuita National Park coral reef trail and rainforest on hidden gem shore excursion from Puerto Limon Costa Rica",
+     "Raccoon on a sandy forest trail at Cahuita National Park on shore excursion from Puerto Limon, Costa Rica",
      "Cahuita National Park<br/><span class=\"text-cr-300\">Shore Excursion</span>",
      "Coastal trail through rainforest meeting turquoise Caribbean waters — snorkeling, wildlife and a quieter alternative to canal crowds."),
     ("hero-jaguar.html", "Jaguar Rescue Centre", "Wildlife Rehabilitation", "jaguar-rescue-centre.png",
@@ -407,22 +407,22 @@ print("Heroes written")
   </div>
   <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
-      <div class="card-media h-44"><img src="images/tortuguero-canals.png" alt="Tortuguero-style canal boat safari through Costa Rica rainforest on shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
+      <div class="card-media h-44"><img src="images/tortuguero-canals.png" alt="Canal through dense tropical rainforest at Tortuguero National Park on shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
       <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Tortuguero Canals</h3><p class="text-sm text-gray-500 flex-1">Jungle waterway boat safari — Puerto Limon's signature wildlife experience.</p>
       <a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Canal Tour</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
-      <div class="card-media h-44"><img src="images/sloth-sanctuary.png" alt="Sloth sanctuary with rescued wildlife on family shore excursion from Puerto Limon Costa Rica cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
+      <div class="card-media h-44"><img src="images/sloth-sanctuary.png" alt="Two-toed sloth hanging from a mossy tree branch at a Sloth Sanctuary on shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
       <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Sloth Sanctuary</h3><p class="text-sm text-gray-500 flex-1">Up-close sloths and monkeys — ideal for families and first-timers.</p>
       <a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Sloth Tour</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
-      <div class="card-media h-44"><img src="images/veragua-rainforest.png" alt="Veragua Rainforest aerial tram and trails on shore excursion from Puerto Limon Costa Rica cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
+      <div class="card-media h-44"><img src="images/veragua-rainforest.png" alt="Three-toed sloth in Veragua Rainforest canopy on shore excursion from Puerto Limon Costa Rica cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
       <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Veragua Rainforest</h3><p class="text-sm text-gray-500 flex-1">Canopy tram, waterfalls and rainforest biodiversity.</p>
       <a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Rainforest Tour</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
-      <div class="card-media h-44"><img src="images/cahuita-national-park.png" alt="Cahuita National Park coastal rainforest trail on hidden gem shore excursion from Puerto Limon Costa Rica" width="600" height="352" loading="lazy" decoding="async" /></div>
+      <div class="card-media h-44"><img src="images/cahuita-national-park.png" alt="Raccoon on a forest trail at Cahuita National Park on hidden gem shore excursion from Puerto Limon Costa Rica" width="600" height="352" loading="lazy" decoding="async" /></div>
       <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Cahuita National Park</h3><p class="text-sm text-gray-500 flex-1">Coastal rainforest trail and Caribbean reef scenery.</p>
       <a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Cahuita Tour</a></div>
     </div>
@@ -450,17 +450,17 @@ print("Heroes written")
       <a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Rescue Centre</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
-      <div class="card-media h-44"><img src="images/tortuguero-canals.png" alt="Rainforest canal boat with monkeys and birds on Tortuguero shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
+      <div class="card-media h-44"><img src="images/tortuguero-canals.png" alt="Rainforest canal at Tortuguero National Park on wildlife shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
       <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Canal Wildlife Safari</h3><p class="text-sm text-gray-500 flex-1">Boat tour through jungle waterways — Puerto Limon's top draw.</p>
       <a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Tortuguero</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
-      <div class="card-media h-44"><img src="images/sloth.png" alt="Three-toed sloth in Costa Rica rainforest on wildlife shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
+      <div class="card-media h-44"><img src="images/sloth.png" alt="Two-toed sloth in lush green rainforest at a Sloth Sanctuary on wildlife shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
       <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Sloths &amp; Monkeys</h3><p class="text-sm text-gray-500 flex-1">Sanctuary and rainforest routes for reliable wildlife viewing.</p>
       <a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Wildlife Tour</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
-      <div class="card-media h-44"><img src="images/monkeys.png" alt="White-faced capuchin monkey in Costa Rica rainforest on shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
+      <div class="card-media h-44"><img src="images/veragua-rainforest.png" alt="Three-toed sloth in Veragua Rainforest on wildlife shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
       <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Rainforest Wildlife</h3><p class="text-sm text-gray-500 flex-1">Monkeys, birds and tropical flora across Caribbean Costa Rica.</p>
       <a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Veragua Tour</a></div>
     </div>
@@ -487,7 +487,7 @@ print("Heroes written")
 </div></section>
 <section class="py-16 bg-white"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="grid lg:grid-cols-2 gap-12 items-center">
   <div class="card-media rounded-3xl overflow-hidden aspect-[4/3] shadow-lg">
-    <img src="images/rainforest-wildlife.png" alt="Costa Rica rainforest wildlife including monkeys and tropical birds on Puerto Limon shore excursion" width="600" height="450" loading="lazy" decoding="async" />
+    <img src="images/veragua-rainforest.png" alt="Three-toed sloth in lush green Veragua Rainforest canopy on Puerto Limon shore excursion" width="600" height="450" loading="lazy" decoding="async" />
   </div>
   <div>
     <h2 class="text-3xl font-display font-bold text-gray-900 mb-4">Wildlife Safaris From Puerto Limon</h2>
@@ -537,8 +537,8 @@ print("Home content written")
     "Tortuguero Canals", "Most Popular", "popular-badge",
     "Tortuguero-style canal tours are the headline Puerto Limon shore excursion — flat-bottom boats glide through rainforest waterways where howler monkeys, toucans, herons and caimans may appear along the banks. Naturalist guides explain Caribbean ecology while operators coordinate departure and return times with your ship's all-aboard schedule.",
     "tortuguero-canals.png",
-    "Tortuguero-style canal boat safari through Costa Rica rainforest on shore excursion from Puerto Limon cruise port",
-    [("tortuguero-canals.png", "Jungle canal boat tour with lush rainforest banks on Tortuguero shore excursion from Puerto Limon", "Canal Boat Safari", "Slow-paced waterway tour through dense tropical forest — the classic Puerto Limon wildlife experience."),
+    "Murky green canal winding through dense tropical rainforest at Tortuguero National Park on Puerto Limon shore excursion",
+    [("tortuguero-canals.png", "Canal boat view of lush rainforest waterway at Tortuguero National Park on shore excursion from Puerto Limon", "Canal Boat Safari", "Slow-paced waterway tour through dense tropical forest — the classic Puerto Limon wildlife experience."),
      ("monkeys.png", "Howler or capuchin monkeys in rainforest canopy on Tortuguero canal tour from Puerto Limon Costa Rica", "Monkey Spotting", "Monkeys are frequently seen along canal routes, though sightings vary by season and time of day."),
      ("birds.png", "Tropical birds including toucans and herons on Tortuguero canal wildlife tour from Puerto Limon", "Birdwatching", "Caribbean lowland birds thrive along canal edges — bring binoculars if you have them.")],
     {"Best For": "Wildlife lovers &amp; first-time Costa Rica visitors", "Duration": "5–6 hours typical", "Walking Required": "Minimal — mostly seated boat tour", "Return To Ship Confidence": "High with reputable cruise operators", "Family Friendly": "Good — calm boat ride suits most ages", "Wildlife Rating": "High (seasonal — not guaranteed)"},
@@ -548,10 +548,10 @@ print("Home content written")
     "Sloth Sanctuary", "Best for Families", "best-for-badge",
     "Sloth sanctuary excursions are Puerto Limon's most family-friendly shore option — rescued two- and three-toed sloths, monkeys and other rainforest animals in managed habitats with naturalist guides. Drive times from the cruise terminal are manageable, and the format suits mixed-age groups who want close-up wildlife without a long canal day.",
     "sloth-sanctuary.png",
-    "Sloth sanctuary with rescued two-toed and three-toed sloths on family shore excursion from Puerto Limon Costa Rica cruise port",
-    [("sloth.png", "Three-toed sloth hanging in Costa Rica rainforest at sanctuary on Puerto Limon shore excursion", "Sloth Encounters", "Sanctuary settings offer reliable viewing of rescued sloths — still respect that animals behave on their own schedule."),
+    "Two-toed sloth hanging from a mossy tree branch in the lush green rainforest of a Sloth Sanctuary near Puerto Limon, Costa Rica",
+    [("sloth.png", "Two-toed sloth hanging in Costa Rica rainforest at a Sloth Sanctuary on Puerto Limon shore excursion", "Sloth Encounters", "Sanctuary settings offer reliable viewing of rescued sloths — still respect that animals behave on their own schedule."),
      ("monkeys.png", "Capuchin monkeys at wildlife sanctuary on sloth tour shore excursion from Puerto Limon Costa Rica", "Monkeys &amp; More", "Many sanctuaries also care for monkeys, toucans and other rescued Caribbean species."),
-     ("sloth-sanctuary.png", "Guided sanctuary walk with naturalist explaining Costa Rica wildlife on Puerto Limon cruise excursion", "Naturalist Guides", "Local experts share conservation stories and rainforest ecology.")],
+     ("sloth-sanctuary.png", "Sloth hanging in lush green canopy at a wildlife sanctuary on Puerto Limon cruise shore excursion", "Naturalist Guides", "Local experts share conservation stories and rainforest ecology.")],
     {"Best For": "Families, kids &amp; first-timers", "Duration": "4–5 hours typical", "Walking Required": "Easy — short paths and viewing areas", "Return To Ship Confidence": "High — shorter format with buffer", "Family Friendly": "Excellent for all ages", "Wildlife Rating": "Very good (sanctuary animals)"},
     LINKS_DEFAULT))
 
@@ -559,8 +559,8 @@ print("Home content written")
     "Veragua Rainforest", "Best Rainforest Experience", "wildlife-badge",
     "Veragua Rainforest Adventure &amp; Research Park delivers Costa Rica's Caribbean biodiversity through aerial tram rides, waterfall trails and wildlife exhibits. It suits cruise passengers who want immersive rainforest scenery — canopy views, hummingbirds and forest trails — with structured timing back to the Puerto Limon/Moin cruise terminal.",
     "veragua-rainforest.png",
-    "Veragua Rainforest aerial tram and waterfall trails on shore excursion from Puerto Limon Costa Rica cruise port",
-    [("veragua-rainforest.png", "Aerial tram through Veragua Rainforest canopy on shore excursion from Puerto Limon Costa Rica", "Aerial Tram", "Glide through the canopy layer for a perspective you cannot get on foot."),
+    "Three-toed sloth hanging from a tree branch in the lush green canopy of Veragua Rainforest on shore excursion from Puerto Limon cruise port",
+    [("veragua-rainforest.png", "Sloth in Veragua Rainforest canopy on aerial tram and wildlife shore excursion from Puerto Limon Costa Rica", "Aerial Tram", "Glide through the canopy layer for a perspective you cannot get on foot."),
      ("rainforest-wildlife.png", "Costa Rica rainforest trail with tropical flora on Veragua shore excursion from Puerto Limon", "Waterfall Trails", "Guided walks to forest waterfalls with interpretive stops along the way."),
      ("birds.png", "Hummingbirds and tropical birds at Veragua Rainforest on Puerto Limon wildlife shore excursion", "Wildlife Exhibits", "Research park exhibits highlight Caribbean species — sightings in the wild still vary.")],
     {"Best For": "Rainforest immersion &amp; adventure seekers", "Duration": "5–6 hours typical", "Walking Required": "Moderate — trails and tram platforms", "Return To Ship Confidence": "High with cruise-timed departures", "Family Friendly": "Good for school-age children and up", "Wildlife Rating": "Good to high (forest habitat)"},
@@ -570,10 +570,10 @@ print("Home content written")
     "Cahuita National Park", "Hidden Gem", "hidden-gem-badge",
     "Cahuita National Park is Puerto Limon's hidden gem — a flat coastal trail where rainforest meets the Caribbean reef. Guided walks may reveal monkeys, sloths and tropical birds, while calm seas sometimes allow snorkeling over shallow reef sections. It is a quieter alternative to crowded canal routes for travelers who want nature plus beach scenery.",
     "cahuita-national-park.png",
-    "Cahuita National Park coastal rainforest trail and Caribbean reef on hidden gem shore excursion from Puerto Limon Costa Rica",
-    [("cahuita-national-park.png", "Coastal trail through Cahuita National Park rainforest meeting Caribbean Sea on Puerto Limon excursion", "Coastal Rainforest Trail", "Flat, scenic path where jungle and turquoise water meet."),
-     ("rainforest-wildlife.png", "Wildlife along Cahuita National Park trail on shore excursion from Puerto Limon Costa Rica cruise port", "Trail Wildlife", "Monkeys and sloths are often spotted — but never guaranteed every visit."),
-     ("cahuita-national-park.png", "Caribbean reef snorkeling at Cahuita when conditions allow on Puerto Limon shore excursion", "Reef &amp; Snorkeling", "Snorkeling depends on weather and sea conditions — confirm with your operator.")],
+    "Raccoon on a sandy forest trail at Cahuita National Park on hidden gem shore excursion from Puerto Limon, Costa Rica",
+    [("cahuita-national-park.png", "Coastal forest trail wildlife at Cahuita National Park on Puerto Limon shore excursion", "Coastal Rainforest Trail", "Flat, scenic path where jungle and turquoise water meet."),
+     ("cahuita-national-park.png", "Raccoon and wildlife along Cahuita National Park trail on shore excursion from Puerto Limon Costa Rica", "Trail Wildlife", "Monkeys and sloths are often spotted — but never guaranteed every visit."),
+     ("cahuita-national-park.png", "Wildlife on sandy paths at Cahuita National Park on Puerto Limon cruise shore excursion", "Reef &amp; Snorkeling", "Snorkeling depends on weather and sea conditions — confirm with your operator.")],
     {"Best For": "Nature lovers seeking a quieter route", "Duration": "5–6 hours typical", "Walking Required": "Easy to moderate — flat coastal trail", "Return To Ship Confidence": "Good with planned buffer", "Family Friendly": "Good — trail suits mixed ages", "Wildlife Rating": "Good (trail &amp; reef habitat)"},
     LINKS_DEFAULT))
 

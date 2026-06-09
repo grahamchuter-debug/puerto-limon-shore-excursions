@@ -10,12 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 IMAGES = ROOT / "images"
 
 DOWNLOADS: list[tuple[str, str]] = [
-    ("hero-puerto-limon.png", "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=1920&q=80&fm=jpg"),
-    ("tortuguero-canals.png", "https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&q=80&fm=jpg"),
-    ("sloth-sanctuary.png", "https://images.unsplash.com/photo-1455849318743-b2233052fcff?w=1920&q=80&fm=jpg"),
-    ("sloth.png", "https://images.unsplash.com/photo-1455849318743-b2233052fcff?w=1920&q=80&fm=jpg"),
-    ("veragua-rainforest.png", "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1920&q=80&fm=jpg"),
-    ("cahuita-national-park.png", "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1920&q=80&fm=jpg"),
+    # Custom images — do not overwrite from Unsplash: hero-puerto-limon, tortuguero-canals, veragua-rainforest, sloth-sanctuary, sloth, cahuita-national-park
     ("jaguar-rescue-centre.png", "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=1920&q=80&fm=jpg"),
     ("puerto-limon-port.png", "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1920&q=80&fm=jpg"),
     ("puerto-limon-intro.png", "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=1920&q=80&fm=jpg"),
