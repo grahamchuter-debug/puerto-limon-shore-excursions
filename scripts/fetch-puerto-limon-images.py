@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 IMAGES = ROOT / "images"
 
 DOWNLOADS: list[tuple[str, str]] = [
-    # Custom images — do not overwrite from Unsplash: hero-puerto-limon, tortuguero-canals, veragua-rainforest, sloth-sanctuary, sloth, cahuita-national-park
+    # Custom images  -  do not overwrite from Unsplash: hero-puerto-limon, tortuguero-canals, veragua-rainforest, sloth-sanctuary, sloth, cahuita-national-park
     ("jaguar-rescue-centre.png", "https://images.unsplash.com/photo-1518791841217-8f162f1e1131?w=1920&q=80&fm=jpg"),
     ("puerto-limon-port.png", "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1920&q=80&fm=jpg"),
     ("puerto-limon-intro.png", "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=1920&q=80&fm=jpg"),

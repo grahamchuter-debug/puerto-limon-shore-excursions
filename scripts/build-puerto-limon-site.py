@@ -16,7 +16,7 @@ HERO_GRADIENT = (
 
 TOUR_CHECKLIST = [
     "Cruise-friendly timing",
-    "Wildlife opportunities (may vary by season — do not overpromise)",
+    "Wildlife opportunities (may vary by season  -  do not overpromise)",
     "Easy logistics from the cruise terminal",
     "Return-to-ship confidence with operator buffer",
     "Local naturalist expertise",
@@ -34,7 +34,7 @@ RETURN_BADGE = (
     '<svg fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">'
     '<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" '
     'd="M3 17h18M5 17l2-8h10l2 8M9 9l1-4h4l1 4"/></svg>'
-    "Return To Ship On Time</span>"
+    "Plan a return window</span>"
 )
 
 
@@ -197,7 +197,7 @@ def tour_content(
     <h2 class="text-2xl font-display font-bold text-gray-900 mb-4">Why cruise passengers choose this excursion</h2>
     <p class="text-gray-600 leading-relaxed mb-6">{intro}</p>
     <ul class="space-y-3 mb-6">{checks}</ul>
-    <p class="text-xs text-gray-500">Confirm departure times, inclusions and return policies with your operator before booking. Wildlife sightings are never guaranteed — seasons and weather affect what you may see.</p>
+    <p class="text-xs text-gray-500">Confirm departure times, inclusions and return policies with your operator before booking. Wildlife sightings are never promised  -  seasons and weather affect what you may see.</p>
   </div>
   <div class="card-media rounded-3xl overflow-hidden aspect-[4/3] shadow-lg">
     <img src="images/{image}" alt="{alt}" width="600" height="450" loading="lazy" decoding="async" />
@@ -326,11 +326,11 @@ LINKS_DEFAULT = [
 ]
 
 HOME_FAQ = [
-    ("How long do cruise ships stay in Puerto Limon?", "Most Puerto Limon port calls run 8 to 10 hours — enough for a full wildlife or rainforest excursion with return buffer before all aboard."),
+    ("How long do cruise ships stay in Puerto Limon?", "Most Puerto Limon port calls run 8 to 10 hours  -  enough for a full wildlife or rainforest excursion with return buffer before all aboard."),
     ("What is the best shore excursion from Puerto Limon?", "Tortuguero-style canal tours are the most popular for wildlife. Sloth sanctuaries suit families; Veragua and Cahuita offer rainforest and coastal nature. Match the tour to your interests and port time."),
-    ("Can you see sloths and monkeys from Puerto Limon?", "Many excursions visit sanctuaries or rainforest areas where sloths and monkeys are often spotted, but sightings vary by season, weather and habitat — no operator can guarantee wildlife every trip."),
+    ("Can you see sloths and monkeys from Puerto Limon?", "Many excursions visit sanctuaries or rainforest areas where sloths and monkeys are often spotted, but sightings vary by season, weather and habitat  -  no operator should promise specific animals every trip."),
     ("Is Puerto Limon safe for cruise passengers?", "Tourist areas and organized shore excursions are generally safe when you stay with reputable operators, follow guide advice and avoid wandering alone in unfamiliar neighborhoods."),
-    ("Ship excursion or book independently in Puerto Limon?", "Ship tours guarantee the vessel waits if the operator is late. Reputable local operators plan returns with buffer — always confirm policies and your all-aboard time before booking ashore."),
+    ("Ship excursion or book independently in Puerto Limon?", "Ship-sold tours often include a wait-if-late policy from the cruise line. Reputable local operators plan returns with buffer  -  always confirm policies and your all-aboard time before booking ashore."),
 ]
 
 # --- Heroes ---
@@ -338,7 +338,7 @@ HOME_FAQ = [
     "partials/hero-home.html", eyebrow="Puerto Limon · Costa Rica", image="hero-puerto-limon.png",
     aria="Sloth hanging from a tree branch in Costa Rica rainforest on Puerto Limon shore excursion",
     title_html='Puerto Limon Shore<br/><span class="text-cr-300">Excursions</span><br/>from the Cruise Port',
-    lead="Sloths, monkeys, rainforest canals, wildlife sanctuaries and national parks — the Costa Rica shore excursions cruise passengers book from Puerto Limon on the Caribbean coast.",
+    lead="Sloths, monkeys, rainforest canals, wildlife sanctuaries and national parks  -  the Costa Rica shore excursions cruise passengers book from Puerto Limon on the Caribbean coast.",
     actions='''<a href="best-puerto-limon-shore-excursions.html" class="btn-primary inline-flex items-center justify-center gap-2 text-white font-semibold px-7 py-3 rounded-full text-sm shadow-xl">View Puerto Limon Excursions</a>
           <a href="puerto-limon-cruise-port-guide.html" class="btn-outline inline-flex items-center justify-center gap-2 text-white font-semibold px-7 py-3 rounded-full text-sm">Plan Your Port Day</a>''',
     tags='''<span class="inline-flex items-center bg-white/10 border border-white/25 rounded-full px-3.5 py-1.5 text-xs font-semibold text-white">Sloths &amp; Monkeys</span>
@@ -364,23 +364,23 @@ HERO_PAGES = [
     ("hero-tortuguero.html", "Tortuguero Canals", "Rainforest Waterways", "tortuguero-canals.png",
      "Murky green canal winding through dense tropical rainforest at Tortuguero National Park on Puerto Limon shore excursion",
      "Tortuguero Canals<br/><span class=\"text-cr-300\">from Puerto Limon</span>",
-     "Boat safari through jungle waterways — monkeys, birds, caimans and lush canal scenery on Costa Rica's Caribbean side."),
+     "Boat safari through jungle waterways  -  monkeys, birds, caimans and lush canal scenery on Costa Rica's Caribbean side."),
     ("hero-sloth.html", "Sloth Sanctuary", "Wildlife Up Close", "sloth-sanctuary.png",
      "Two-toed sloth hanging from a mossy tree branch in the lush green rainforest of a Sloth Sanctuary near Puerto Limon, Costa Rica",
      "Sloth Sanctuary<br/><span class=\"text-cr-300\">Shore Excursion</span>",
-     "Family-friendly sanctuary visits with sloths, monkeys and rescued rainforest animals — easy logistics from the cruise terminal."),
+     "Family-friendly sanctuary visits with sloths, monkeys and rescued rainforest animals  -  easy logistics from the cruise terminal."),
     ("hero-veragua.html", "Veragua Rainforest", "Canopy &amp; Trails", "veragua-rainforest.png",
      "Three-toed sloth hanging from a tree branch in the lush green canopy of Veragua Rainforest on Puerto Limon shore excursion",
      "Veragua Rainforest<br/><span class=\"text-cr-300\">Shore Excursion</span>",
-     "Aerial tram, waterfall trails and wildlife exhibits in a private rainforest reserve — Costa Rica's Caribbean biodiversity up close."),
+     "Aerial tram, waterfall trails and wildlife exhibits in a private rainforest reserve  -  Costa Rica's Caribbean biodiversity up close."),
     ("hero-cahuita.html", "Cahuita National Park", "Coastal Rainforest", "cahuita-national-park.png",
      "Raccoon on a sandy forest trail at Cahuita National Park on shore excursion from Puerto Limon, Costa Rica",
      "Cahuita National Park<br/><span class=\"text-cr-300\">Shore Excursion</span>",
-     "Coastal trail through rainforest meeting turquoise Caribbean waters — snorkeling, wildlife and a quieter alternative to canal crowds."),
+     "Coastal trail through rainforest meeting turquoise Caribbean waters  -  snorkeling, wildlife and a quieter alternative to canal crowds."),
     ("hero-jaguar.html", "Jaguar Rescue Centre", "Wildlife Rehabilitation", "jaguar-rescue-centre.png",
      "Jaguar Rescue Centre wildlife rehabilitation tour on shore excursion from Puerto Limon Costa Rica cruise port",
      "Jaguar Rescue Centre<br/><span class=\"text-cr-300\">Shore Excursion</span>",
-     "Guided visit to a respected rescue centre — sloths, monkeys, big cats and birds with conservation-focused naturalist guides."),
+     "Guided visit to a respected rescue centre  -  sloths, monkeys, big cats and birds with conservation-focused naturalist guides."),
     ("hero-worth-visiting.html", "Worth Visiting?", "Cruise Planning", "puerto-limon-intro.png",
      "Costa Rica Caribbean rainforest and wildlife for cruise passengers evaluating Puerto Limon port calls",
      "Is Puerto Limon<br/><span class=\"text-cr-300\">Worth Visiting?</span>",
@@ -403,17 +403,17 @@ print("Heroes written")
   <div class="text-center mb-10">
     <div class="section-label mx-auto">Best Excursions</div>
     <h2 class="text-3xl sm:text-4xl font-display font-bold text-gray-900 mb-4">Best Puerto Limon Cruise Excursions</h2>
-    <p class="text-gray-600 text-sm max-w-2xl mx-auto">Ranked for cruise schedules — Tortuguero canals, sloth sanctuaries, Veragua rainforest, Cahuita National Park and wildlife rescue centres across Costa Rica's Caribbean coast.</p>
+    <p class="text-gray-600 text-sm max-w-2xl mx-auto">Ranked for cruise schedules  -  Tortuguero canals, sloth sanctuaries, Veragua rainforest, Cahuita National Park and wildlife rescue centres across Costa Rica's Caribbean coast.</p>
   </div>
   <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
       <div class="card-media h-44"><img src="images/tortuguero-canals.png" alt="Canal through dense tropical rainforest at Tortuguero National Park on shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
-      <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Tortuguero Canals</h3><p class="text-sm text-gray-500 flex-1">Jungle waterway boat safari — Puerto Limon's signature wildlife experience.</p>
+      <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Tortuguero Canals</h3><p class="text-sm text-gray-500 flex-1">Jungle waterway boat safari - habitat-focused; sightings vary by day.</p>
       <a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Canal Tour</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
       <div class="card-media h-44"><img src="images/sloth-sanctuary.png" alt="Two-toed sloth hanging from a mossy tree branch at a Sloth Sanctuary on shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
-      <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Sloth Sanctuary</h3><p class="text-sm text-gray-500 flex-1">Up-close sloths and monkeys — ideal for families and first-timers.</p>
+      <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Sloth Sanctuary</h3><p class="text-sm text-gray-500 flex-1">Sanctuary visits where sloth and monkey viewing is often easier - still confirm current rules.</p>
       <a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Sloth Tour</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
@@ -433,7 +433,7 @@ print("Heroes written")
   <div>
     <div class="inline-flex items-center gap-2 text-ocean-600 text-xs font-semibold tracking-widest uppercase mb-3"><div class="w-8 h-px bg-ocean-400"></div>Puerto Limon Cruise Port</div>
     <h2 class="text-3xl sm:text-4xl font-display font-bold text-gray-900 mb-5">Why Cruise Passengers<br/><span class="text-ocean-600">Choose Puerto Limon</span></h2>
-    <p class="text-gray-600 leading-relaxed mb-5">Puerto Limon is Costa Rica's Caribbean gateway — not a typical beach-only stop. From this port you reach <strong>rainforest canals</strong>, <strong>sloth sanctuaries</strong>, <strong>Veragua's canopy tram</strong>, <strong>Cahuita National Park</strong> and the <strong>Jaguar Rescue Centre</strong>. Most port calls run <strong>8–10 hours</strong>, enough for a full wildlife safari with return buffer. The city also reflects vibrant <strong>Afro-Caribbean culture</strong> — worth a taste if your schedule allows.</p>
+    <p class="text-gray-600 leading-relaxed mb-5">Puerto Limon is Costa Rica's Caribbean gateway  -  not a typical beach-only stop. From this port you reach <strong>rainforest canals</strong>, <strong>sloth sanctuaries</strong>, <strong>Veragua's canopy tram</strong>, <strong>Cahuita National Park</strong> and the <strong>Jaguar Rescue Centre</strong>. Most port calls run <strong>8-10 hours</strong>, enough for a full wildlife safari with return buffer. The city also reflects vibrant <strong>Afro-Caribbean culture</strong>  -  worth a taste if your schedule allows.</p>
     <a href="puerto-limon-cruise-port-guide.html" class="btn-ocean inline-flex items-center justify-center gap-2 text-white font-semibold px-7 py-3.5 rounded-full text-sm shadow-lg">Plan Your Port Day</a>
   </div>
   <div class="info-image rounded-3xl aspect-[4/3] shadow-2xl overflow-hidden">
@@ -451,7 +451,7 @@ print("Heroes written")
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
       <div class="card-media h-44"><img src="images/tortuguero-canals.png" alt="Rainforest canal at Tortuguero National Park on wildlife shore excursion from Puerto Limon cruise port" width="600" height="352" loading="lazy" decoding="async" /></div>
-      <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Canal Wildlife Safari</h3><p class="text-sm text-gray-500 flex-1">Boat tour through jungle waterways — Puerto Limon's top draw.</p>
+      <div class="p-6 flex flex-col flex-1"><h3 class="text-lg font-display font-semibold text-gray-900 mb-2">Canal Wildlife Safari</h3><p class="text-sm text-gray-500 flex-1">Boat tour through jungle waterways  -  Puerto Limon's top draw.</p>
       <a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="mt-5 btn-ocean inline-flex items-center justify-center text-white text-xs font-semibold px-5 py-2.5 rounded-full">Tortuguero</a></div>
     </div>
     <div class="card-hover bg-white rounded-3xl overflow-hidden shadow-md border border-cr-50 flex flex-col">
@@ -467,21 +467,21 @@ print("Heroes written")
   </div>
 </div></section>''' + f'''
 <section class="pb-8 bg-white"><div class="max-w-7xl mx-auto px-4">{snapshot({
-    "Typical Time In Port": "8–10 hours (typical)",
+    "Typical Time In Port": "8-10 hours (typical)",
     "Best For": "Wildlife, rainforest, canals &amp; sanctuaries",
-    "Activity Level": "Varies — see comparison",
+    "Activity Level": "Varies  -  see comparison",
     "Family Friendly": "Excellent with age-appropriate tour picks",
-    "Return To Ship Friendly": "Operators usually allow 60–90 min buffer",
+    "Return To Ship Friendly": "Operators usually allow 60-90 min buffer",
     "Popular Excursion Types": "Canals, sloths, Veragua, Cahuita, rescue centre",
 })}</div></section>''' + '''
 <section class="py-16 bg-sand-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
   <h2 class="text-3xl font-display font-bold text-gray-900 text-center mb-10">Top Things To Do in Puerto Limon</h2>
   <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 text-sm">
-    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Tortuguero Canals</h3><p class="text-gray-600">Boat safari through rainforest waterways — monkeys, birds, caimans and lush canal scenery on Costa Rica's Caribbean side.</p></div>
-    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Sloth Sanctuaries</h3><p class="text-gray-600">Rescued sloths and monkeys up close — family-friendly with manageable drive times from the cruise terminal.</p></div>
-    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Veragua Rainforest</h3><p class="text-gray-600">Aerial tram, waterfall trails and wildlife exhibits in a private reserve — strong rainforest immersion.</p></div>
-    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Cahuita National Park</h3><p class="text-gray-600">Coastal trail where rainforest meets reef — snorkeling and wildlife with a quieter, hidden-gem feel.</p></div>
-    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Jaguar Rescue Centre</h3><p class="text-gray-600">Respected rehabilitation centre with naturalist guides — sloths, monkeys, big cats and birds.</p></div>
+    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Tortuguero Canals</h3><p class="text-gray-600">Boat safari through rainforest waterways  -  monkeys, birds, caimans and lush canal scenery on Costa Rica's Caribbean side.</p></div>
+    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Sloth Sanctuaries</h3><p class="text-gray-600">Rescued sloths and monkeys up close  -  family-friendly with manageable drive times from the cruise terminal.</p></div>
+    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Veragua Rainforest</h3><p class="text-gray-600">Aerial tram, waterfall trails and wildlife exhibits in a private reserve  -  strong rainforest immersion.</p></div>
+    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Cahuita National Park</h3><p class="text-gray-600">Coastal trail where rainforest meets reef  -  snorkeling and wildlife with a quieter, hidden-gem feel.</p></div>
+    <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Jaguar Rescue Centre</h3><p class="text-gray-600">Respected rehabilitation centre with naturalist guides  -  sloths, monkeys, big cats and birds.</p></div>
     <div class="bg-white rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Afro-Caribbean Culture</h3><p class="text-gray-600">Caribbean cuisine, music and market culture in Puerto Limon city when your schedule allows a town stop.</p></div>
   </div>
 </div></section>
@@ -492,7 +492,7 @@ print("Heroes written")
   <div>
     <h2 class="text-3xl font-display font-bold text-gray-900 mb-4">Wildlife Safaris From Puerto Limon</h2>
     <p class="text-gray-600 leading-relaxed mb-4">Puerto Limon's real advantage is Caribbean rainforest access. <a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-ocean-600 font-medium">Tortuguero-style canal tours</a> draw the biggest crowds but deliver iconic waterway wildlife. <a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-ocean-600 font-medium">Sloth sanctuaries</a> suit travelers who want predictable close-up encounters without long boat rides.</p>
-    <p class="text-gray-600 leading-relaxed mb-5">Wildlife sightings vary by season and weather — no tour can guarantee monkeys or sloths every trip. Reputable operators use naturalist guides and plan return times with buffer before all aboard.</p>
+    <p class="text-gray-600 leading-relaxed mb-5">Wildlife sightings vary by season and weather  -  no tour can promise monkeys or sloths every trip. Reputable operators use naturalist guides and plan return times with buffer before all aboard.</p>
     <a href="best-puerto-limon-shore-excursions.html" class="text-ocean-600 font-semibold text-sm">Compare all excursions →</a>
   </div>
 </div></div></section>
@@ -500,7 +500,7 @@ print("Heroes written")
   <div>
     <h2 class="text-3xl font-display font-bold text-gray-900 mb-4">Rainforest &amp; National Parks</h2>
     <p class="text-gray-600 leading-relaxed mb-4"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-ocean-600 font-medium">Veragua Rainforest</a> pairs aerial tram rides with waterfall trails for strong canopy immersion. <a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-ocean-600 font-medium">Cahuita National Park</a> offers a coastal rainforest walk where reef snorkeling may be possible in calm conditions.</p>
-    <p class="text-gray-600 leading-relaxed mb-5">For animal lovers, the <a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600 font-medium">Jaguar Rescue Centre</a> combines conservation education with rescued wildlife — a meaningful alternative to purely scenic tours.</p>
+    <p class="text-gray-600 leading-relaxed mb-5">For animal lovers, the <a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600 font-medium">Jaguar Rescue Centre</a> combines conservation education with rescued wildlife  -  a meaningful alternative to purely scenic tours.</p>
     <a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold text-sm">Veragua rainforest tours →</a>
   </div>
   <div class="card-media rounded-3xl overflow-hidden aspect-[4/3] shadow-lg">
@@ -509,22 +509,21 @@ print("Heroes written")
 </div></div></section>
 <section class="py-16 bg-sand-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
   <h2 class="text-3xl sm:text-4xl font-display font-bold text-gray-900 text-center mb-4">Which Puerto Limon Excursion Is Right for Me?</h2>
-  <p class="text-center text-gray-600 text-sm max-w-2xl mx-auto mb-10">Match your port day to canals, sanctuaries, rainforest or coastal nature — timed for typical 8–10 hour Puerto Limon cruise calls in Costa Rica.</p>
+  <p class="text-center text-gray-600 text-sm max-w-2xl mx-auto mb-10">Match your port day to canals, sanctuaries, rainforest or coastal nature  -  timed for typical 8-10 hour Puerto Limon cruise calls in Costa Rica.</p>
   <div class="overflow-x-auto rounded-3xl border border-cr-100 shadow-sm">
     <table class="w-full text-sm text-left min-w-[720px]">
       <thead class="bg-ocean-800 text-white"><tr>
         <th class="py-4 px-4 font-semibold rounded-tl-3xl">Excursion</th>
         <th class="py-4 px-3 font-semibold">Duration</th>
         <th class="py-4 px-3 font-semibold">Best For</th>
-        <th class="py-4 px-3 font-semibold">Wildlife Rating</th>
         <th class="py-4 px-4 font-semibold rounded-tr-3xl">Details</th>
       </tr></thead>
       <tbody class="bg-white">
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-ocean-600">Tortuguero Canals</a></td><td class="py-4 px-3 text-gray-600">5–6 hrs</td><td class="py-4 px-3 text-gray-600">Canal wildlife safari</td><td class="py-4 px-3 text-gray-600">High (seasonal)</td><td class="py-4 pl-3"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-ocean-600">Sloth Sanctuary</a></td><td class="py-4 px-3 text-gray-600">4–5 hrs</td><td class="py-4 px-3 text-gray-600">Families &amp; first-timers</td><td class="py-4 px-3 text-gray-600">Very good (sanctuary)</td><td class="py-4 pl-3"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-ocean-600">Veragua Rainforest</a></td><td class="py-4 px-3 text-gray-600">5–6 hrs</td><td class="py-4 px-3 text-gray-600">Rainforest immersion</td><td class="py-4 px-3 text-gray-600">Good to high</td><td class="py-4 pl-3"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-ocean-600">Cahuita National Park</a></td><td class="py-4 px-3 text-gray-600">5–6 hrs</td><td class="py-4 px-3 text-gray-600">Coastal hidden gem</td><td class="py-4 px-3 text-gray-600">Good (trail &amp; reef)</td><td class="py-4 pl-3"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600">Jaguar Rescue Centre</a></td><td class="py-4 px-3 text-gray-600">4–5 hrs</td><td class="py-4 px-3 text-gray-600">Animal lovers</td><td class="py-4 px-3 text-gray-600">Very good (rescued animals)</td><td class="py-4 pl-3"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-ocean-600">Tortuguero Canals</a></td><td class="py-4 px-3 text-gray-600">5-6 hrs</td><td class="py-4 px-3 text-gray-600">Canal wildlife safari</td><td class="py-4 pl-3"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-ocean-600">Sloth Sanctuary</a></td><td class="py-4 px-3 text-gray-600">4-5 hrs</td><td class="py-4 px-3 text-gray-600">Families &amp; first-timers</td><td class="py-4 pl-3"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-ocean-600">Veragua Rainforest</a></td><td class="py-4 px-3 text-gray-600">5-6 hrs</td><td class="py-4 px-3 text-gray-600">Rainforest immersion</td><td class="py-4 pl-3"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-ocean-600">Cahuita National Park</a></td><td class="py-4 px-3 text-gray-600">5-6 hrs</td><td class="py-4 px-3 text-gray-600">Coastal hidden gem</td><td class="py-4 pl-3"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600">Jaguar Rescue Centre</a></td><td class="py-4 px-3 text-gray-600">4-5 hrs</td><td class="py-4 px-3 text-gray-600">Animal lovers</td><td class="py-4 pl-3"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -535,57 +534,57 @@ print("Home content written")
 # --- Tour pages ---
 (ROOT / "content/tortuguero-canals-shore-excursion-puerto-limon.html").write_text(tour_content(
     "Tortuguero Canals", "Most Popular", "popular-badge",
-    "Tortuguero-style canal tours are the headline Puerto Limon shore excursion — flat-bottom boats glide through rainforest waterways where howler monkeys, toucans, herons and caimans may appear along the banks. Naturalist guides explain Caribbean ecology while operators coordinate departure and return times with your ship's all-aboard schedule.",
+    "Tortuguero-style canal tours are the headline Puerto Limon shore excursion  -  flat-bottom boats glide through rainforest waterways where howler monkeys, toucans, herons and caimans may appear along the banks. Naturalist guides explain Caribbean ecology while operators coordinate departure and return times with your ship's all-aboard schedule.",
     "tortuguero-canals.png",
     "Murky green canal winding through dense tropical rainforest at Tortuguero National Park on Puerto Limon shore excursion",
-    [("tortuguero-canals.png", "Canal boat view of lush rainforest waterway at Tortuguero National Park on shore excursion from Puerto Limon", "Canal Boat Safari", "Slow-paced waterway tour through dense tropical forest — the classic Puerto Limon wildlife experience."),
+    [("tortuguero-canals.png", "Canal boat view of lush rainforest waterway at Tortuguero National Park on shore excursion from Puerto Limon", "Canal Boat Safari", "Slow-paced waterway tour through dense tropical forest  -  the classic Puerto Limon wildlife experience."),
      ("monkeys.png", "Howler or capuchin monkeys in rainforest canopy on Tortuguero canal tour from Puerto Limon Costa Rica", "Monkey Spotting", "Monkeys are frequently seen along canal routes, though sightings vary by season and time of day."),
-     ("birds.png", "Tropical birds including toucans and herons on Tortuguero canal wildlife tour from Puerto Limon", "Birdwatching", "Caribbean lowland birds thrive along canal edges — bring binoculars if you have them.")],
-    {"Best For": "Wildlife lovers &amp; first-time Costa Rica visitors", "Duration": "5–6 hours typical", "Walking Required": "Minimal — mostly seated boat tour", "Return To Ship Confidence": "High with reputable cruise operators", "Family Friendly": "Good — calm boat ride suits most ages", "Wildlife Rating": "High (seasonal — not guaranteed)"},
+     ("birds.png", "Tropical birds including toucans and herons on Tortuguero canal wildlife tour from Puerto Limon", "Birdwatching", "Caribbean lowland birds thrive along canal edges  -  bring binoculars if you have them.")],
+    {"Best For": "Wildlife lovers &amp; first-time Costa Rica visitors", "Duration": "5-6 hours typical", "Walking Required": "Minimal  -  mostly seated boat tour", "Return planning": "Confirm operator buffer and all-aboard time", "Family Friendly": "Good  -  calm boat ride suits most ages", "Wildlife note": "Sightings vary by season and weather - never guaranteed"},
     LINKS_DEFAULT))
 
 (ROOT / "content/sloth-sanctuary-shore-excursion-puerto-limon.html").write_text(tour_content(
     "Sloth Sanctuary", "Best for Families", "best-for-badge",
-    "Sloth sanctuary excursions are Puerto Limon's most family-friendly shore option — rescued two- and three-toed sloths, monkeys and other rainforest animals in managed habitats with naturalist guides. Drive times from the cruise terminal are manageable, and the format suits mixed-age groups who want close-up wildlife without a long canal day.",
+    "Sloth sanctuary excursions are Puerto Limon's most family-friendly shore option  -  rescued two- and three-toed sloths, monkeys and other rainforest animals in managed habitats with naturalist guides. Drive times from the cruise terminal are manageable, and the format suits mixed-age groups who want close-up wildlife without a long canal day.",
     "sloth-sanctuary.png",
     "Two-toed sloth hanging from a mossy tree branch in the lush green rainforest of a Sloth Sanctuary near Puerto Limon, Costa Rica",
-    [("sloth.png", "Two-toed sloth hanging in Costa Rica rainforest at a Sloth Sanctuary on Puerto Limon shore excursion", "Sloth Encounters", "Sanctuary settings offer reliable viewing of rescued sloths — still respect that animals behave on their own schedule."),
+    [("sloth.png", "Two-toed sloth hanging in Costa Rica rainforest at a Sloth Sanctuary on Puerto Limon shore excursion", "Sloth Encounters", "Sanctuary settings offer reliable viewing of rescued sloths  -  still respect that animals behave on their own schedule."),
      ("monkeys.png", "Capuchin monkeys at wildlife sanctuary on sloth tour shore excursion from Puerto Limon Costa Rica", "Monkeys &amp; More", "Many sanctuaries also care for monkeys, toucans and other rescued Caribbean species."),
      ("sloth-sanctuary.png", "Sloth hanging in lush green canopy at a wildlife sanctuary on Puerto Limon cruise shore excursion", "Naturalist Guides", "Local experts share conservation stories and rainforest ecology.")],
-    {"Best For": "Families, kids &amp; first-timers", "Duration": "4–5 hours typical", "Walking Required": "Easy — short paths and viewing areas", "Return To Ship Confidence": "High — shorter format with buffer", "Family Friendly": "Excellent for all ages", "Wildlife Rating": "Very good (sanctuary animals)"},
+    {"Best For": "Families, kids &amp; first-timers", "Duration": "4-5 hours typical", "Walking Required": "Easy  -  short paths and viewing areas", "Return planning": "Shorter formats often leave more return margin - still confirm", "Family Friendly": "Excellent for all ages", "Wildlife note": "Sanctuary animals on site - wild sightings still vary"},
     LINKS_DEFAULT))
 
 (ROOT / "content/veragua-rainforest-shore-excursion-puerto-limon.html").write_text(tour_content(
     "Veragua Rainforest", "Best Rainforest Experience", "wildlife-badge",
-    "Veragua Rainforest Adventure &amp; Research Park delivers Costa Rica's Caribbean biodiversity through aerial tram rides, waterfall trails and wildlife exhibits. It suits cruise passengers who want immersive rainforest scenery — canopy views, hummingbirds and forest trails — with structured timing back to the Puerto Limon/Moin cruise terminal.",
+    "Veragua Rainforest Adventure &amp; Research Park delivers Costa Rica's Caribbean biodiversity through aerial tram rides, waterfall trails and wildlife exhibits. It suits cruise passengers who want immersive rainforest scenery  -  canopy views, hummingbirds and forest trails  -  with structured timing back to the Puerto Limon/Moin cruise terminal.",
     "veragua-rainforest.png",
     "Three-toed sloth hanging from a tree branch in the lush green canopy of Veragua Rainforest on shore excursion from Puerto Limon cruise port",
     [("veragua-rainforest.png", "Sloth in Veragua Rainforest canopy on aerial tram and wildlife shore excursion from Puerto Limon Costa Rica", "Aerial Tram", "Glide through the canopy layer for a perspective you cannot get on foot."),
      ("rainforest-wildlife.png", "Costa Rica rainforest trail with tropical flora on Veragua shore excursion from Puerto Limon", "Waterfall Trails", "Guided walks to forest waterfalls with interpretive stops along the way."),
-     ("birds.png", "Hummingbirds and tropical birds at Veragua Rainforest on Puerto Limon wildlife shore excursion", "Wildlife Exhibits", "Research park exhibits highlight Caribbean species — sightings in the wild still vary.")],
-    {"Best For": "Rainforest immersion &amp; adventure seekers", "Duration": "5–6 hours typical", "Walking Required": "Moderate — trails and tram platforms", "Return To Ship Confidence": "High with cruise-timed departures", "Family Friendly": "Good for school-age children and up", "Wildlife Rating": "Good to high (forest habitat)"},
+     ("birds.png", "Hummingbirds and tropical birds at Veragua Rainforest on Puerto Limon wildlife shore excursion", "Wildlife Exhibits", "Research park exhibits highlight Caribbean species  -  sightings in the wild still vary.")],
+    {"Best For": "Rainforest immersion &amp; adventure seekers", "Duration": "5-6 hours typical", "Walking Required": "Moderate  -  trails and tram platforms", "Return planning": "Confirm cruise-timed departures and return plan", "Family Friendly": "Good for school-age children and up", "Wildlife note": "Forest habitat - sightings chance-based"},
     LINKS_DEFAULT))
 
 (ROOT / "content/cahuita-national-park-shore-excursion-puerto-limon.html").write_text(tour_content(
     "Cahuita National Park", "Hidden Gem", "hidden-gem-badge",
-    "Cahuita National Park is Puerto Limon's hidden gem — a flat coastal trail where rainforest meets the Caribbean reef. Guided walks may reveal monkeys, sloths and tropical birds, while calm seas sometimes allow snorkeling over shallow reef sections. It is a quieter alternative to crowded canal routes for travelers who want nature plus beach scenery.",
+    "Cahuita National Park is Puerto Limon's hidden gem  -  a flat coastal trail where rainforest meets the Caribbean reef. Guided walks may reveal monkeys, sloths and tropical birds, while calm seas sometimes allow snorkeling over shallow reef sections. It is a quieter alternative to crowded canal routes for travelers who want nature plus beach scenery.",
     "cahuita-national-park.png",
     "Raccoon on a sandy forest trail at Cahuita National Park on hidden gem shore excursion from Puerto Limon, Costa Rica",
     [("cahuita-national-park.png", "Coastal forest trail wildlife at Cahuita National Park on Puerto Limon shore excursion", "Coastal Rainforest Trail", "Flat, scenic path where jungle and turquoise water meet."),
-     ("cahuita-national-park.png", "Raccoon and wildlife along Cahuita National Park trail on shore excursion from Puerto Limon Costa Rica", "Trail Wildlife", "Monkeys and sloths are often spotted — but never guaranteed every visit."),
-     ("cahuita-national-park.png", "Wildlife on sandy paths at Cahuita National Park on Puerto Limon cruise shore excursion", "Reef &amp; Snorkeling", "Snorkeling depends on weather and sea conditions — confirm with your operator.")],
-    {"Best For": "Nature lovers seeking a quieter route", "Duration": "5–6 hours typical", "Walking Required": "Easy to moderate — flat coastal trail", "Return To Ship Confidence": "Good with planned buffer", "Family Friendly": "Good — trail suits mixed ages", "Wildlife Rating": "Good (trail &amp; reef habitat)"},
+     ("cahuita-national-park.png", "Raccoon and wildlife along Cahuita National Park trail on shore excursion from Puerto Limon Costa Rica", "Trail Wildlife", "Monkeys and sloths are often spotted  -  but never promised on every visit."),
+     ("cahuita-national-park.png", "Wildlife on sandy paths at Cahuita National Park on Puerto Limon cruise shore excursion", "Reef &amp; Snorkeling", "Snorkeling depends on weather and sea conditions  -  confirm with your operator.")],
+    {"Best For": "Nature lovers seeking a quieter route", "Duration": "5-6 hours typical", "Walking Required": "Easy to moderate  -  flat coastal trail", "Return planning": "Confirm planned buffer with the operator", "Family Friendly": "Good  -  trail suits mixed ages", "Wildlife note": "Trail and reef habitat - sightings chance-based"},
     LINKS_DEFAULT))
 
 (ROOT / "content/jaguar-rescue-centre-shore-excursion-puerto-limon.html").write_text(tour_content(
     "Jaguar Rescue Centre", "Best for Animal Lovers", "best-for-badge",
-    "The Jaguar Rescue Centre near Puerto Limon rehabilitates injured and orphaned rainforest animals — sloths, monkeys, anteaters, birds and big cats when present. Guided tours focus on conservation rather than performance, making this a meaningful shore excursion for animal lovers who want ethical wildlife encounters with naturalist expertise and cruise-friendly timing.",
+    "The Jaguar Rescue Centre near Puerto Limon rehabilitates injured and orphaned rainforest animals  -  sloths, monkeys, anteaters, birds and big cats when present. Guided tours focus on conservation rather than performance, making this a meaningful shore excursion for animal lovers who want ethical wildlife encounters with naturalist expertise and cruise-friendly timing.",
     "jaguar-rescue-centre.png",
     "Jaguar Rescue Centre wildlife rehabilitation tour with rescued sloths and monkeys on shore excursion from Puerto Limon Costa Rica",
     [("jaguar-rescue-centre.png", "Guided tour at Jaguar Rescue Centre with rescued Costa Rica wildlife on Puerto Limon shore excursion", "Conservation Tour", "Learn how injured animals are rehabilitated for release when possible."),
-     ("sloth.png", "Rescued sloth at Jaguar Rescue Centre on wildlife shore excursion from Puerto Limon Costa Rica cruise port", "Rescued Sloths", "Close viewing of sloths under expert supervision — animals on their own schedule."),
+     ("sloth.png", "Rescued sloth at Jaguar Rescue Centre on wildlife shore excursion from Puerto Limon Costa Rica cruise port", "Rescued Sloths", "Close viewing of sloths under expert supervision  -  animals on their own schedule."),
      ("monkeys.png", "Rescued monkeys at Jaguar Rescue Centre on animal lover shore excursion from Puerto Limon Costa Rica", "Monkey &amp; Bird Enclosures", "See Caribbean species cared for by dedicated staff and volunteers.")],
-    {"Best For": "Animal lovers &amp; conservation-minded travelers", "Duration": "4–5 hours typical", "Walking Required": "Easy — guided paths between enclosures", "Return To Ship Confidence": "High — compact site, planned returns", "Family Friendly": "Excellent — educational for kids", "Wildlife Rating": "Very good (rescued animals on site)"},
+    {"Best For": "Animal lovers &amp; conservation-minded travelers", "Duration": "4-5 hours typical", "Walking Required": "Easy  -  guided paths between enclosures", "Return planning": "Compact sites can leave more margin - still confirm returns", "Family Friendly": "Excellent  -  educational for kids", "Wildlife note": "Rescued animals on site - not a wild-sighting guarantee"},
     LINKS_DEFAULT))
 
 print("Tour content written")
@@ -593,7 +592,7 @@ print("Tour content written")
 BEST_FAQ = [
     ("Which Puerto Limon excursion is best for wildlife?", "Tortuguero-style canal tours offer the broadest wild-habitat experience. Sloth sanctuaries and the Jaguar Rescue Centre provide more predictable animal viewing. Sightings always vary by season."),
     ("Best excursion for families with kids?", "Sloth sanctuary tours and the Jaguar Rescue Centre suit mixed ages with easy walking and close-up animals. Canal tours work well for children who can sit calmly on a boat."),
-    ("Do I need a full port day for Puerto Limon tours?", "Most top excursions run 4–6 hours plus transport — comfortable on typical 8–10 hour port calls. Confirm end times against your all-aboard before booking."),
+    ("Do I need a full port day for Puerto Limon tours?", "Most top excursions run 4-6 hours plus transport  -  comfortable on typical 8-10 hour port calls. Confirm end times against your all-aboard before booking."),
 ]
 
 (ROOT / "content/best-puerto-limon-shore-excursions.html").write_text(f'''<section class="pt-8 pb-4 bg-white"><div class="max-w-3xl mx-auto px-4 text-center">
@@ -601,11 +600,11 @@ BEST_FAQ = [
   <p class="text-gray-600 leading-relaxed text-sm">Operators meet at the <strong>Puerto Limon / Moin cruise terminal</strong> and plan returns with buffer before all aboard. Compare wildlife, rainforest and family options below and confirm times before booking.</p>
 </div></section>
 <section class="pb-8 bg-white"><div class="max-w-7xl mx-auto px-4">{snapshot({
-    "Typical Time In Port": "8–10 hours (typical)",
+    "Typical Time In Port": "8-10 hours (typical)",
     "Best For": "Comparing all excursion types",
-    "Activity Level": "Varies — see comparison",
+    "Activity Level": "Varies  -  see comparison",
     "Family Friendly": "Excellent with right picks",
-    "Return To Ship Friendly": "Operators usually allow 60–90 min buffer",
+    "Return To Ship Friendly": "Operators usually allow 60-90 min buffer",
     "Popular Excursion Types": "See comparison table below",
 })}</div></section>
 <section class="py-16 bg-sand-50"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -617,15 +616,14 @@ BEST_FAQ = [
         <th class="py-4 px-4 font-semibold rounded-tl-3xl">Excursion</th>
         <th class="py-4 px-3 font-semibold">Duration</th>
         <th class="py-4 px-3 font-semibold">Best For</th>
-        <th class="py-4 px-3 font-semibold">Wildlife Rating</th>
         <th class="py-4 px-4 font-semibold rounded-tr-3xl">Details</th>
       </tr></thead>
       <tbody class="bg-white">
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-ocean-600">Tortuguero Canals</a> <span class="popular-badge text-[10px] py-0.5 px-2">Most Popular</span></td><td class="py-4 px-3 text-gray-600">5–6 hrs</td><td class="py-4 px-3 text-gray-600">Canal wildlife safari</td><td class="py-4 px-3 text-gray-600">High (seasonal)</td><td class="py-4 pl-3"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-ocean-600">Sloth Sanctuary</a> <span class="best-for-badge text-[10px] py-0.5 px-2">Best for Families</span></td><td class="py-4 px-3 text-gray-600">4–5 hrs</td><td class="py-4 px-3 text-gray-600">Families &amp; first-timers</td><td class="py-4 px-3 text-gray-600">Very good (sanctuary)</td><td class="py-4 pl-3"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-ocean-600">Veragua Rainforest</a> <span class="wildlife-badge text-[10px] py-0.5 px-2">Best Rainforest</span></td><td class="py-4 px-3 text-gray-600">5–6 hrs</td><td class="py-4 px-3 text-gray-600">Rainforest immersion</td><td class="py-4 px-3 text-gray-600">Good to high</td><td class="py-4 pl-3"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-ocean-600">Cahuita National Park</a> <span class="hidden-gem-badge text-[10px] py-0.5 px-2">Hidden Gem</span></td><td class="py-4 px-3 text-gray-600">5–6 hrs</td><td class="py-4 px-3 text-gray-600">Coastal nature</td><td class="py-4 px-3 text-gray-600">Good (trail &amp; reef)</td><td class="py-4 pl-3"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
-        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600">Jaguar Rescue Centre</a> <span class="best-for-badge text-[10px] py-0.5 px-2">Animal Lovers</span></td><td class="py-4 px-3 text-gray-600">4–5 hrs</td><td class="py-4 px-3 text-gray-600">Conservation &amp; rescued wildlife</td><td class="py-4 px-3 text-gray-600">Very good (on site)</td><td class="py-4 pl-3"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-ocean-600">Tortuguero Canals</a> <span class="popular-badge text-[10px] py-0.5 px-2">Most Popular</span></td><td class="py-4 px-3 text-gray-600">5-6 hrs</td><td class="py-4 px-3 text-gray-600">Canal wildlife safari</td><td class="py-4 pl-3"><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-ocean-600">Sloth Sanctuary</a> <span class="best-for-badge text-[10px] py-0.5 px-2">Best for Families</span></td><td class="py-4 px-3 text-gray-600">4-5 hrs</td><td class="py-4 px-3 text-gray-600">Families &amp; first-timers</td><td class="py-4 pl-3"><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-ocean-600">Veragua Rainforest</a> <span class="wildlife-badge text-[10px] py-0.5 px-2">Best Rainforest</span></td><td class="py-4 px-3 text-gray-600">5-6 hrs</td><td class="py-4 px-3 text-gray-600">Rainforest immersion</td><td class="py-4 pl-3"><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-ocean-600">Cahuita National Park</a> <span class="hidden-gem-badge text-[10px] py-0.5 px-2">Hidden Gem</span></td><td class="py-4 px-3 text-gray-600">5-6 hrs</td><td class="py-4 px-3 text-gray-600">Coastal nature</td><td class="py-4 pl-3"><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
+        <tr class="border-b border-cr-50 hover:bg-sand-50/80"><td class="py-4 pr-4 font-semibold"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600">Jaguar Rescue Centre</a> <span class="best-for-badge text-[10px] py-0.5 px-2">Animal Lovers</span></td><td class="py-4 px-3 text-gray-600">4-5 hrs</td><td class="py-4 px-3 text-gray-600">Conservation &amp; rescued wildlife</td><td class="py-4 pl-3"><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-cr-600 font-medium text-xs">Guide →</a></td></tr>
       </tbody>
     </table>
   </div>
@@ -636,9 +634,9 @@ BEST_FAQ = [
     <div class="bg-sand-50 rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Wildlife Seekers</h3><p class="text-gray-600 mb-3">Canal safaris for wild habitat; sanctuaries for close-up sloths and monkeys.</p><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Tortuguero Canals →</a></div>
     <div class="bg-sand-50 rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">Families</h3><p class="text-gray-600 mb-3">Sloth sanctuaries and rescue centre tours with easy logistics and short walks.</p><a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Sloth Sanctuary →</a></div>
     <div class="bg-sand-50 rounded-3xl p-6 border border-cr-100"><h3 class="font-display font-bold text-lg mb-2">First-Timers</h3><p class="text-gray-600 mb-3">Canals or sloth tours deliver iconic Costa Rica without extreme activity.</p><a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Canal Tour →</a></div>
-    <div class="bg-ocean-50 rounded-3xl p-6 border border-ocean-100"><h3 class="font-display font-bold text-lg mb-2">Hidden Gem</h3><p class="text-gray-600 mb-3">Cahuita National Park — coastal rainforest trail away from canal crowds.</p><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Cahuita →</a></div>
+    <div class="bg-ocean-50 rounded-3xl p-6 border border-ocean-100"><h3 class="font-display font-bold text-lg mb-2">Hidden Gem</h3><p class="text-gray-600 mb-3">Cahuita National Park  -  coastal rainforest trail away from canal crowds.</p><a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Cahuita →</a></div>
     <div class="bg-ocean-50 rounded-3xl p-6 border border-ocean-100"><h3 class="font-display font-bold text-lg mb-2">Rainforest Depth</h3><p class="text-gray-600 mb-3">Veragua aerial tram and waterfall trails for canopy immersion.</p><a href="veragua-rainforest-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Veragua →</a></div>
-    <div class="bg-ocean-50 rounded-3xl p-6 border border-ocean-100"><h3 class="font-display font-bold text-lg mb-2">Animal Lovers</h3><p class="text-gray-600 mb-3">Jaguar Rescue Centre — ethical conservation-focused wildlife visit.</p><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Rescue Centre →</a></div>
+    <div class="bg-ocean-50 rounded-3xl p-6 border border-ocean-100"><h3 class="font-display font-bold text-lg mb-2">Animal Lovers</h3><p class="text-gray-600 mb-3">Jaguar Rescue Centre  -  ethical conservation-focused wildlife visit.</p><a href="jaguar-rescue-centre-shore-excursion-puerto-limon.html" class="text-ocean-600 font-semibold">Rescue Centre →</a></div>
   </div>
 </div></section>
 <section class="pb-16 bg-white"><div class="max-w-3xl mx-auto px-4">{related_links(LINKS_DEFAULT)}</div></section>
@@ -647,29 +645,29 @@ BEST_FAQ = [
 
 (ROOT / "content/puerto-limon-cruise-port-guide.html").write_text(f'''<section class="pt-8 pb-4 bg-white"><div class="max-w-3xl mx-auto px-4">
   <h2 class="text-3xl font-display font-bold text-gray-900 mb-4 text-center">Puerto Limon Cruise Port Guide</h2>
-  <p class="text-gray-600 leading-relaxed text-sm text-center">Practical advice for first-time cruise passengers docking in Puerto Limon, Costa Rica — terminal layout, transport, wildlife excursions, safety and return-to-ship confidence.</p>
+  <p class="text-gray-600 leading-relaxed text-sm text-center">Practical advice for first-time cruise passengers docking in Puerto Limon, Costa Rica  -  terminal layout, transport, wildlife excursions, safety and return-to-ship confidence.</p>
 </div></section>
 <section class="pb-8 bg-white"><div class="max-w-7xl mx-auto px-4">{snapshot({
-    "Typical Time In Port": "8–10 hours (typical)",
+    "Typical Time In Port": "8-10 hours (typical)",
     "Best For": "Caribbean rainforest &amp; wildlife gateway",
     "Activity Level": "Depends on excursion choice",
     "Family Friendly": "Excellent with age-appropriate tours",
-    "Return To Ship Friendly": "Allow 60–90 min buffer on independent tours",
+    "Return To Ship Friendly": "Allow 60-90 min buffer on independent tours",
     "Popular Excursion Types": "Canals, sloths, Veragua, Cahuita",
 })}</div></section>
 <section class="py-12 bg-white"><div class="max-w-3xl mx-auto px-4 sm:px-6 space-y-8 text-sm text-gray-600 leading-relaxed">
   <div><h3 class="text-xl font-display font-bold text-gray-900 mb-3">Where do cruise ships dock?</h3>
-  <p>Most ships use the <strong>Puerto Limon cruise terminal</strong> or the larger <strong>Moin container/cruise port</strong> a short distance north. Both serve Caribbean Costa Rica — confirm which terminal your ship uses on your cruise app. Terminal areas have taxi stands, vendor stalls and excursion meeting points; independent operators usually pick up at the terminal gate or a signed assembly area.</p></div>
+  <p>Most ships use the <strong>Puerto Limon cruise terminal</strong> or the larger <strong>Moin container/cruise port</strong> a short distance north. Both serve Caribbean Costa Rica  -  confirm which terminal your ship uses on your cruise app. Terminal areas have taxi stands, vendor stalls and excursion meeting points; independent operators usually pick up at the terminal gate or a signed assembly area.</p></div>
   <div><h3 class="text-xl font-display font-bold text-gray-900 mb-3">Terminal info &amp; local transport</h3>
-  <p>The port zone is functional rather than resort-style. <strong>Taxis</strong> and <strong>pre-booked tours</strong> are the practical options for wildlife excursions — public transport is limited for cruise timeframes. USD is widely accepted; Costa Rican colones (CRC) are official currency. ATMs may be available in town but not always at the pier — bring cash if your tour requires it.</p></div>
+  <p>The port zone is functional rather than resort-style. <strong>Taxis</strong> and <strong>pre-booked tours</strong> are the practical options for wildlife excursions  -  public transport is limited for cruise timeframes. USD is widely accepted; Costa Rican colones (CRC) are official currency. ATMs may be available in town but not always at the pier  -  bring cash if your tour requires it.</p></div>
   <div><h3 class="text-xl font-display font-bold text-gray-900 mb-3">Excursion timing tips</h3>
-  <ul class="list-disc pl-5 space-y-2"><li>Canal and rainforest tours often depart within 30–60 minutes of docking — be ready when you disembark.</li><li>Most wildlife excursions run 4–6 hours plus transport — fits 8–10 hour port calls comfortably.</li><li>Account for terminal walk-out time when meeting your guide.</li><li>Rainforest weather shifts quickly — pack a light rain layer and insect repellent.</li></ul></div>
+  <ul class="list-disc pl-5 space-y-2"><li>Canal and rainforest tours often depart within 30-60 minutes of docking  -  be ready when you disembark.</li><li>Most wildlife excursions run 4-6 hours plus transport  -  fits 8-10 hour port calls comfortably.</li><li>Account for terminal walk-out time when meeting your guide.</li><li>Rainforest weather shifts quickly  -  pack a light rain layer and insect repellent.</li></ul></div>
   <div><h3 class="text-xl font-display font-bold text-gray-900 mb-3">Wildlife opportunities</h3>
-  <p>Puerto Limon is Costa Rica's primary <strong>Caribbean wildlife port</strong>. Sloths, monkeys, toucans, caimans and tropical birds appear on canal and rainforest routes — but sightings vary by season, weather and habitat. Sanctuaries and rescue centres offer more predictable viewing of rescued animals. No operator should guarantee specific wild sightings every trip.</p></div>
+  <p>Puerto Limon is Costa Rica's primary <strong>Caribbean nature gateway</strong>. Sloths, monkeys, toucans, caimans and tropical birds appear on canal and rainforest routes  -  but sightings vary by season, weather and habitat. Sanctuaries and rescue centres offer more predictable viewing of rescued animals. No operator should promise specific wild sightings every trip.</p></div>
   <div><h3 class="text-xl font-display font-bold text-gray-900 mb-3">Safety advice</h3>
-  <p>Stay with organized excursions or reputable guides in unfamiliar areas. Avoid displaying valuables in crowded terminal zones. Drink bottled water if unsure. Follow naturalist instructions around wildlife — do not feed or touch wild animals. Puerto Limon city has vibrant Afro-Caribbean culture worth exploring with a guide if time allows.</p></div>
+  <p>Stay with organized excursions or reputable guides in unfamiliar areas. Avoid displaying valuables in crowded terminal zones. Drink bottled water if unsure. Follow naturalist instructions around wildlife  -  do not feed or touch wild animals. Puerto Limon city has vibrant Afro-Caribbean culture worth exploring with a guide if time allows.</p></div>
   <div><h3 class="text-xl font-display font-bold text-gray-900 mb-3">Return-to-ship advice</h3>
-  <p>Ship excursions guarantee the vessel waits if the tour is late. Independent operators should state a return policy — look for tours that build in <strong>60–90 minutes</strong> before all aboard. Keep your cruise line's port contact number and confirm excursion end times the morning you dock.</p></div>
+  <p>Ship-sold tours often include a wait-if-late policy from the cruise line. Independent operators should state a return policy  -  look for tours that state a clear return plan and leave a sensible buffer before all aboard. Keep your cruise line's port contact number and confirm excursion end times the morning you dock.</p></div>
 </div></section>
 <section class="pb-16 bg-white"><div class="max-w-3xl mx-auto px-4">{related_links(LINKS_DEFAULT)}</div></section>
 {cta_section()}''')
@@ -681,11 +679,11 @@ print("Guide content part 1 written")
   <p class="text-gray-600 text-sm">Sample itineraries for wildlife-focused port days. Adjust based on your ship's actual schedule and confirm tour availability before booking.</p>
 </div></section>
 <section class="pb-8 bg-white"><div class="max-w-7xl mx-auto px-4">{snapshot({
-    "Typical Time In Port": "8–10 hours (typical)",
+    "Typical Time In Port": "8-10 hours (typical)",
     "Best For": "Planning your full port day",
     "Activity Level": "Varies by itinerary",
     "Family Friendly": "Choose itinerary to match ages",
-    "Return To Ship Friendly": "Always keep 60–90 min buffer",
+    "Return To Ship Friendly": "Always keep 60-90 min buffer",
     "Popular Excursion Types": "See itineraries below",
 })}</div></section>
 <section class="py-12 bg-sand-50"><div class="max-w-3xl mx-auto px-4 space-y-10">
@@ -693,12 +691,12 @@ print("Guide content part 1 written")
     <span class="popular-badge mb-3 inline-block">Full Wildlife Day</span>
     <h3 class="text-xl font-display font-bold text-gray-900 mb-3">Morning: Tortuguero Canal Safari</h3>
     <ol class="text-sm text-gray-600 space-y-2 list-decimal pl-5">
-      <li>Early departure from Puerto Limon/Moin terminal — meet your operator promptly after disembarkation.</li>
-      <li>Coach to canal launch point, then 1.5–2 hour boat safari through rainforest waterways.</li>
-      <li>Naturalist guide points out monkeys, birds and river wildlife — sightings vary by season.</li>
+      <li>Early departure from Puerto Limon/Moin terminal  -  meet your operator promptly after disembarkation.</li>
+      <li>Coach to canal launch point, then 1.5-2 hour boat safari through rainforest waterways.</li>
+      <li>Naturalist guide points out monkeys, birds and river wildlife  -  sightings vary by season.</li>
     </ol>
     <h3 class="text-xl font-display font-bold text-gray-900 mb-3 mt-6">Lunch: Afro-Caribbean Flavors</h3>
-    <p class="text-sm text-gray-600">Many tours include lunch or stop at a local restaurant for rice-and-beans, plantains and Caribbean-spiced dishes — ask when booking.</p>
+    <p class="text-sm text-gray-600">Many tours include lunch or stop at a local restaurant for rice-and-beans, plantains and Caribbean-spiced dishes  -  ask when booking.</p>
     <h3 class="text-xl font-display font-bold text-gray-900 mb-3 mt-6">Afternoon: Return &amp; Optional Shopping</h3>
     <p class="text-sm text-gray-600">Return to port with operator buffer. If time remains, browse terminal vendors for coffee, chocolate and Costa Rica souvenirs before all aboard.</p>
     <a href="tortuguero-canals-shore-excursion-puerto-limon.html" class="inline-block mt-4 text-ocean-600 font-semibold text-sm">Tortuguero Canals guide →</a>
@@ -707,10 +705,10 @@ print("Guide content part 1 written")
     <span class="best-for-badge mb-3 inline-block">Family Day</span>
     <h3 class="text-xl font-display font-bold text-gray-900 mb-3">Sloth Sanctuary + Town Stop</h3>
     <ol class="text-sm text-gray-600 space-y-2 list-decimal pl-5">
-      <li>Morning sloth sanctuary visit — close-up rescued wildlife with short, easy walking paths.</li>
+      <li>Morning sloth sanctuary visit  -  close-up rescued wildlife with short, easy walking paths.</li>
       <li>Lunch in Puerto Limon or at a tour stop with Caribbean cuisine.</li>
       <li>Afternoon return with time buffer; optional brief city market stop if your tour allows.</li>
-      <li>Comfortable timing for 8-hour port calls — less driving than full canal routes.</li>
+      <li>Comfortable timing for 8-hour port calls  -  less driving than full canal routes.</li>
     </ol>
     <a href="sloth-sanctuary-shore-excursion-puerto-limon.html" class="inline-block mt-4 text-ocean-600 font-semibold text-sm">Sloth Sanctuary guide →</a>
   </div>
@@ -718,10 +716,10 @@ print("Guide content part 1 written")
     <span class="hidden-gem-badge mb-3 inline-block">Rainforest + Coast</span>
     <h3 class="text-xl font-display font-bold text-gray-900 mb-3">Veragua or Cahuita Combo Day</h3>
     <ol class="text-sm text-gray-600 space-y-2 list-decimal pl-5">
-      <li>Morning Veragua aerial tram and waterfall trail — canopy views and forest immersion.</li>
+      <li>Morning Veragua aerial tram and waterfall trail  -  canopy views and forest immersion.</li>
       <li>Or choose Cahuita National Park for coastal rainforest trail and possible reef snorkeling.</li>
-      <li>Lunch near the park or included on tour — confirm inclusions when booking.</li>
-      <li>Return advice: verify end time leaves 60–90 minutes before all aboard.</li>
+      <li>Lunch near the park or included on tour  -  confirm inclusions when booking.</li>
+      <li>Return advice: verify end time leaves a sensible return window before all aboard.</li>
     </ol>
     <a href="cahuita-national-park-shore-excursion-puerto-limon.html" class="inline-block mt-4 text-ocean-600 font-semibold text-sm">Cahuita guide →</a>
   </div>
@@ -730,18 +728,18 @@ print("Guide content part 1 written")
 {cta_section()}''')
 
 WORTH_FAQ = [
-    ("Is Puerto Limon worth visiting on a cruise?", "Yes — if you want Costa Rica rainforest wildlife, canals and sanctuaries. It is one of the best Caribbean ports for sloths, monkeys and jungle scenery."),
+    ("Is Puerto Limon worth visiting on a cruise?", "Yes  -  if you want Costa Rica rainforest wildlife, canals and sanctuaries. It is one of the best Caribbean ports for sloths, monkeys and jungle scenery."),
     ("What is Puerto Limon known for?", "Caribbean rainforest, Tortuguero-style canals, sloth sanctuaries, Afro-Caribbean culture and access to Veragua, Cahuita and wildlife rescue centres."),
     ("Is Puerto Limon safe for cruise passengers?", "Organized shore excursions and tourist routes are generally safe with reputable operators. Stay with your group, avoid wandering alone and follow guide advice."),
-    ("What should cruise passengers do in Puerto Limon?", "Book a wildlife or rainforest excursion — canal safari, sloth sanctuary, Veragua or rescue centre — rather than staying at the terminal unless you have very limited time."),
+    ("What should cruise passengers do in Puerto Limon?", "Book a wildlife or rainforest excursion  -  canal safari, sloth sanctuary, Veragua or rescue centre  -  rather than staying at the terminal unless you have very limited time."),
 ]
 
 (ROOT / "content/is-puerto-limon-worth-visiting.html").write_text(f'''<section class="pt-8 pb-4 bg-white"><div class="max-w-3xl mx-auto px-4">
   <h2 class="text-3xl font-display font-bold text-gray-900 mb-4 text-center">Is Puerto Limon Worth Visiting on a Cruise?</h2>
-  <p class="text-gray-600 text-sm text-center leading-relaxed">An honest look at what Puerto Limon delivers for cruise passengers — and when another port day might suit you better.</p>
+  <p class="text-gray-600 text-sm text-center leading-relaxed">An honest look at what Puerto Limon delivers for cruise passengers  -  and when another port day might suit you better.</p>
 </div></section>
 <section class="pb-8 bg-white"><div class="max-w-7xl mx-auto px-4">{snapshot({
-    "Typical Time In Port": "8–10 hours (typical)",
+    "Typical Time In Port": "8-10 hours (typical)",
     "Best For": "Wildlife &amp; rainforest",
     "Activity Level": "Easy to moderate on most tours",
     "Family Friendly": "Excellent with planning",
@@ -749,10 +747,10 @@ WORTH_FAQ = [
     "Popular Excursion Types": "Canals, sloths, Veragua, Cahuita",
 })}</div></section>
 <section class="py-12 bg-white"><div class="max-w-3xl mx-auto px-4 space-y-6 text-sm text-gray-600 leading-relaxed">
-  <p><strong>Yes — if you want Costa Rica wildlife over a beach-only stop.</strong> Puerto Limon is among the strongest Caribbean cruise ports for rainforest canals, sloth sanctuaries and tropical biodiversity. Unlike generic port towns, Puerto Limon positions you on Costa Rica's lush Caribbean side with long port times that make full wildlife excursions realistic.</p>
-  <p><strong>Puerto Limon shines for nature and culture.</strong> Tortuguero-style canal safaris, sanctuary visits, Veragua's canopy tram and Cahuita's coastal trail are experiences you cannot replicate at a typical beach pier. The city also reflects vibrant Afro-Caribbean heritage — worth tasting local cuisine if your tour includes a stop.</p>
-  <p><strong>Puerto Limon may disappoint if you only want resort beaches.</strong> This is a working Caribbean port and rainforest gateway, not a manicured beach club destination. Wildlife and jungle scenery are the draw — plan an excursion rather than expecting a tropical pool day at the terminal.</p>
-  <p><strong>Wildlife is real but not guaranteed.</strong> Monkeys and sloths appear frequently on good tours, yet seasons and weather affect sightings. Sanctuaries offer more predictable viewing; wild canal routes offer greater habitat diversity with more variability.</p>
+  <p><strong>Yes  -  if you want Costa Rica wildlife over a beach-only stop.</strong> Puerto Limon is among the strongest Caribbean cruise ports for rainforest canals, sloth sanctuaries and tropical biodiversity. Unlike generic port towns, Puerto Limon positions you on Costa Rica's lush Caribbean side with long port times that make full wildlife excursions realistic.</p>
+  <p><strong>Puerto Limon shines for nature and culture.</strong> Tortuguero-style canal safaris, sanctuary visits, Veragua's canopy tram and Cahuita's coastal trail are experiences you cannot replicate at a typical beach pier. The city also reflects vibrant Afro-Caribbean heritage  -  worth tasting local cuisine if your tour includes a stop.</p>
+  <p><strong>Puerto Limon may disappoint if you only want resort beaches.</strong> This is a working Caribbean port and rainforest gateway, not a manicured beach club destination. Wildlife and jungle scenery are the draw  -  plan an excursion rather than expecting a tropical pool day at the terminal.</p>
+  <p><strong>Wildlife is real but not guaranteed.</strong> Monkeys and sloths may appear on some tours; seasons and weather affect sightings - never promised. Sanctuaries offer more predictable viewing; wild canal routes offer greater habitat diversity with more variability.</p>
   <p><strong>Bottom line:</strong> Puerto Limon is worth visiting for cruise passengers who prioritize Costa Rica rainforest and wildlife. See our <a href="puerto-limon-vs-puntarenas-shore-excursions.html" class="text-ocean-600 font-medium">Puerto Limon vs Puntarenas comparison</a> if your itinerary includes both Costa Rica ports.</p>
 </div></section>
 <section class="py-12 bg-sand-50"><div class="max-w-3xl mx-auto px-4">
@@ -768,14 +766,14 @@ WORTH_FAQ = [
 
 (ROOT / "content/puerto-limon-vs-puntarenas-shore-excursions.html").write_text(f'''<section class="pt-8 pb-4 bg-white"><div class="max-w-3xl mx-auto px-4 text-center">
   <h2 class="text-3xl font-display font-bold text-gray-900 mb-4">Puerto Limon vs Puntarenas Shore Excursions</h2>
-  <p class="text-gray-600 text-sm">Both are Costa Rica cruise ports — but they sit on opposite coasts and deliver different port days. Use this comparison to set expectations.</p>
+  <p class="text-gray-600 text-sm">Both are Costa Rica cruise ports  -  but they sit on opposite coasts and deliver different port days. Use this comparison to set expectations.</p>
 </div></section>
 <section class="pb-8 bg-white"><div class="max-w-7xl mx-auto px-4">{snapshot({
-    "Typical Time In Port": "Puerto Limon 8–10 hrs · Puntarenas 8–10 hrs",
+    "Typical Time In Port": "Puerto Limon 8-10 hrs · Puntarenas 8-10 hrs",
     "Best For": "Depends on your priorities",
     "Activity Level": "Both offer easy to moderate options",
     "Family Friendly": "Both excellent with right picks",
-    "Return To Ship Friendly": "Buffer on both — confirm operators",
+    "Return To Ship Friendly": "Buffer on both  -  confirm operators",
     "Popular Excursion Types": "See comparison below",
 })}</div></section>
 <section class="py-12 bg-white"><div class="max-w-4xl mx-auto px-4">
@@ -793,12 +791,12 @@ WORTH_FAQ = [
         <tr class="border-b border-cr-50"><td class="py-4 px-4 font-semibold text-gray-900">Rainforest type</td><td class="py-4 px-4 text-gray-600">Humid Caribbean lowland rainforest</td><td class="py-4 px-4 text-gray-600">Pacific tropical dry forest &amp; montane cloud forest</td></tr>
         <tr class="border-b border-cr-50"><td class="py-4 px-4 font-semibold text-gray-900">Beaches</td><td class="py-4 px-4 text-gray-600">Cahuita coastal trail; working port city</td><td class="py-4 px-4 text-gray-600">Closer to Pacific resort beaches &amp; Nicoya access</td></tr>
         <tr class="border-b border-cr-50"><td class="py-4 px-4 font-semibold text-gray-900">Excursion types</td><td class="py-4 px-4 text-gray-600">Boat canals, sanctuaries, rescue centres</td><td class="py-4 px-4 text-gray-600">Cloud forest, zip-lines, volcano viewpoints</td></tr>
-        <tr class="border-b border-cr-50"><td class="py-4 px-4 font-semibold text-gray-900">Best for families</td><td class="py-4 px-4 text-gray-600">Sloth sanctuaries, calm canal boats</td><td class="py-4 px-4 text-gray-600">Varies — cloud forest drives are longer</td></tr>
-        <tr><td class="py-4 px-4 font-semibold text-gray-900">First-time Costa Rica</td><td class="py-4 px-4 text-gray-600">Iconic sloths &amp; canal wildlife — strong choice</td><td class="py-4 px-4 text-gray-600">Cloud forest drama — different but equally memorable</td></tr>
+        <tr class="border-b border-cr-50"><td class="py-4 px-4 font-semibold text-gray-900">Best for families</td><td class="py-4 px-4 text-gray-600">Sloth sanctuaries, calm canal boats</td><td class="py-4 px-4 text-gray-600">Varies  -  cloud forest drives are longer</td></tr>
+        <tr><td class="py-4 px-4 font-semibold text-gray-900">First-time Costa Rica</td><td class="py-4 px-4 text-gray-600">Iconic sloths &amp; canal wildlife  -  strong choice</td><td class="py-4 px-4 text-gray-600">Cloud forest drama  -  different but equally memorable</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="mt-8 text-sm text-gray-600 leading-relaxed">If your itinerary includes both Costa Rica ports, treat them as complementary — Caribbean wildlife canals in Puerto Limon and Pacific cloud forest or adventure tours from Puntarenas. Neither port is "better"; they showcase different sides of Costa Rica's biodiversity.</p>
+  <p class="mt-8 text-sm text-gray-600 leading-relaxed">If your itinerary includes both Costa Rica ports, treat them as complementary  -  Caribbean wildlife canals in Puerto Limon and Pacific cloud forest or adventure tours from Puntarenas. Neither port is "better"; they showcase different sides of Costa Rica's biodiversity.</p>
 </div></section>
 <section class="pb-16 bg-white"><div class="max-w-3xl mx-auto px-4">{related_links(LINKS_DEFAULT)}</div></section>
 {cta_section()}''')
@@ -808,7 +806,7 @@ print("All content written")
 PAGES = [
     ("index.html", "home", "partials/hero-home.html", "content/home.html", "hero-puerto-limon.png",
      "Puerto Limon Shore Excursion | Wildlife, Rainforest &amp; Tours from Puerto Limon Cruise Port",
-     "Plan Puerto Limon shore excursions for cruise passengers — Tortuguero canals, sloth sanctuaries, Veragua rainforest, Cahuita and wildlife tours from Costa Rica's Caribbean cruise port.",
+     "Plan Puerto Limon shore excursions for cruise passengers  -  Tortuguero canals, sloth sanctuaries, Veragua rainforest, Cahuita and wildlife tours from Costa Rica's Caribbean cruise port.",
      "Puerto Limon shore excursions, Puerto Limon cruise excursions, Puerto Limon cruise port excursions, Tortuguero canals Puerto Limon",
      BASE_URL + "/",
      {"@context": "https://schema.org", "@graph": [
@@ -821,7 +819,7 @@ PAGES = [
      ]}),
     ("best-puerto-limon-shore-excursions.html", "excursions", "partials/hero-best-excursions.html", "content/best-puerto-limon-shore-excursions.html", "best-puerto-limon-excursions.png",
      "Best Puerto Limon Shore Excursions | Compare Top Cruise Tours",
-     "Compare the best Puerto Limon shore excursions for cruise passengers — Tortuguero canals, sloth sanctuaries, Veragua, Cahuita and rescue centre tours with return-to-ship timing.",
+     "Compare the best Puerto Limon shore excursions for cruise passengers  -  Tortuguero canals, sloth sanctuaries, Veragua, Cahuita and rescue centre tours with return-to-ship timing.",
      "best shore excursions in Puerto Limon, Puerto Limon cruise excursions, Puerto Limon shore excursions comparison",
      BASE_URL + "/best-puerto-limon-shore-excursions.html",
      {"@context": "https://schema.org", "@graph": [
@@ -830,49 +828,49 @@ PAGES = [
      ]}),
     ("puerto-limon-cruise-port-guide.html", "port", "partials/hero-port-guide.html", "content/puerto-limon-cruise-port-guide.html", "puerto-limon-port.png",
      "Puerto Limon Cruise Port Guide | Terminal, Timing &amp; Tips",
-     "Puerto Limon cruise port guide — where ships dock at Puerto Limon/Moin terminal, excursion timing, wildlife opportunities, safety and return-to-ship advice.",
+     "Puerto Limon cruise port guide  -  where ships dock at Puerto Limon/Moin terminal, excursion timing, wildlife opportunities, safety and return-to-ship advice.",
      "Puerto Limon cruise port guide, Puerto Limon cruise port excursions, Puerto Limon pier",
      BASE_URL + "/puerto-limon-cruise-port-guide.html",
      {"@context": "https://schema.org", "@type": "TouristInformationCenter", "name": "Puerto Limon Cruise Port Guide", "url": BASE_URL + "/puerto-limon-cruise-port-guide.html"}),
     ("one-day-in-puerto-limon-from-a-cruise-ship.html", "oneday", "partials/hero-one-day.html", "content/one-day-in-puerto-limon-from-a-cruise-ship.html", "one-day-puerto-limon.png",
      "One Day in Puerto Limon from a Cruise Ship | Itinerary Guide",
-     "Sample one-day Puerto Limon itineraries for cruise passengers — wildlife mornings, Afro-Caribbean lunch, rainforest afternoons and return advice.",
+     "Sample one-day Puerto Limon itineraries for cruise passengers  -  wildlife mornings, Afro-Caribbean lunch, rainforest afternoons and return advice.",
      "one day Puerto Limon cruise ship, Puerto Limon itinerary cruise",
      BASE_URL + "/one-day-in-puerto-limon-from-a-cruise-ship.html",
      {"@context": "https://schema.org", "@type": "TouristInformationCenter", "name": "One Day in Puerto Limon", "url": BASE_URL + "/one-day-in-puerto-limon-from-a-cruise-ship.html"}),
     ("tortuguero-canals-shore-excursion-puerto-limon.html", "tortuguero", "partials/hero-tortuguero.html", "content/tortuguero-canals-shore-excursion-puerto-limon.html", "tortuguero-canals.png",
      "Tortuguero Canals Shore Excursion from Puerto Limon | Wildlife Safari",
-     "Tortuguero canals shore excursion from Puerto Limon cruise port — rainforest boat safari with monkeys, birds and naturalist guides plus ship-timed returns.",
+     "Tortuguero canals shore excursion from Puerto Limon cruise port  -  rainforest boat safari with monkeys, birds and naturalist guides plus ship-timed returns.",
      "Tortuguero canals from Puerto Limon cruise port, Tortuguero shore excursion Puerto Limon",
      BASE_URL + "/tortuguero-canals-shore-excursion-puerto-limon.html",
      {"@context": "https://schema.org", "@type": "TouristTrip", "name": "Tortuguero Canals Shore Excursion from Puerto Limon", "description": "Rainforest canal wildlife safari from Puerto Limon cruise port.", "touristType": "Cruise passengers", "provider": {"@type": "Organization", "name": SITE, "url": BASE_URL}}),
     ("sloth-sanctuary-shore-excursion-puerto-limon.html", "sloth", "partials/hero-sloth.html", "content/sloth-sanctuary-shore-excursion-puerto-limon.html", "sloth-sanctuary.png",
      "Sloth Sanctuary Shore Excursion from Puerto Limon | Family Wildlife Tour",
-     "Sloth sanctuary shore excursion from Puerto Limon — rescued sloths, monkeys and family-friendly wildlife with cruise-timed returns.",
+     "Sloth sanctuary shore excursion from Puerto Limon  -  rescued sloths, monkeys and family-friendly wildlife with cruise-timed returns.",
      "Sloth sanctuary Puerto Limon cruise port, sloth tour Puerto Limon shore excursion",
      BASE_URL + "/sloth-sanctuary-shore-excursion-puerto-limon.html",
      {"@context": "https://schema.org", "@type": "TouristTrip", "name": "Sloth Sanctuary Shore Excursion from Puerto Limon", "description": "Family-friendly sloth sanctuary tour from Puerto Limon cruise port.", "touristType": "Cruise passengers", "provider": {"@type": "Organization", "name": SITE, "url": BASE_URL}}),
     ("veragua-rainforest-shore-excursion-puerto-limon.html", "veragua", "partials/hero-veragua.html", "content/veragua-rainforest-shore-excursion-puerto-limon.html", "veragua-rainforest.png",
      "Veragua Rainforest Shore Excursion from Puerto Limon | Canopy Tour",
-     "Veragua Rainforest shore excursion from Puerto Limon — aerial tram, waterfall trails and Caribbean biodiversity with cruise-timed returns.",
+     "Veragua Rainforest shore excursion from Puerto Limon  -  aerial tram, waterfall trails and Caribbean biodiversity with cruise-timed returns.",
      "Veragua Rainforest Puerto Limon cruise port, Veragua shore excursion Puerto Limon",
      BASE_URL + "/veragua-rainforest-shore-excursion-puerto-limon.html",
      {"@context": "https://schema.org", "@type": "TouristTrip", "name": "Veragua Rainforest Shore Excursion from Puerto Limon", "description": "Rainforest aerial tram and trail excursion from Puerto Limon cruise port.", "touristType": "Cruise passengers", "provider": {"@type": "Organization", "name": SITE, "url": BASE_URL}}),
     ("cahuita-national-park-shore-excursion-puerto-limon.html", "cahuita", "partials/hero-cahuita.html", "content/cahuita-national-park-shore-excursion-puerto-limon.html", "cahuita-national-park.png",
      "Cahuita National Park Shore Excursion from Puerto Limon | Coastal Trail",
-     "Cahuita National Park shore excursion from Puerto Limon — coastal rainforest trail, wildlife and reef scenery on a hidden-gem Costa Rica tour.",
+     "Cahuita National Park shore excursion from Puerto Limon  -  coastal rainforest trail, wildlife and reef scenery on a hidden-gem Costa Rica tour.",
      "Cahuita National Park Puerto Limon cruise port, Cahuita shore excursion Puerto Limon",
      BASE_URL + "/cahuita-national-park-shore-excursion-puerto-limon.html",
      {"@context": "https://schema.org", "@type": "TouristTrip", "name": "Cahuita National Park Shore Excursion from Puerto Limon", "description": "Coastal rainforest national park tour from Puerto Limon cruise port.", "touristType": "Cruise passengers", "provider": {"@type": "Organization", "name": SITE, "url": BASE_URL}}),
     ("jaguar-rescue-centre-shore-excursion-puerto-limon.html", "jaguar", "partials/hero-jaguar.html", "content/jaguar-rescue-centre-shore-excursion-puerto-limon.html", "jaguar-rescue-centre.png",
      "Jaguar Rescue Centre Shore Excursion from Puerto Limon | Wildlife Tour",
-     "Jaguar Rescue Centre shore excursion from Puerto Limon — conservation tour with rescued sloths, monkeys and rainforest animals plus cruise-timed returns.",
+     "Jaguar Rescue Centre shore excursion from Puerto Limon  -  conservation tour with rescued sloths, monkeys and rainforest animals plus cruise-timed returns.",
      "Jaguar Rescue Centre Puerto Limon cruise port, wildlife rescue Puerto Limon shore excursion",
      BASE_URL + "/jaguar-rescue-centre-shore-excursion-puerto-limon.html",
      {"@context": "https://schema.org", "@type": "TouristTrip", "name": "Jaguar Rescue Centre Shore Excursion from Puerto Limon", "description": "Wildlife rescue centre tour from Puerto Limon cruise port.", "touristType": "Cruise passengers", "provider": {"@type": "Organization", "name": SITE, "url": BASE_URL}}),
     ("is-puerto-limon-worth-visiting.html", "worth", "partials/hero-worth-visiting.html", "content/is-puerto-limon-worth-visiting.html", "puerto-limon-intro.png",
      "Is Puerto Limon Worth Visiting on a Cruise? | Honest Guide",
-     "Is Puerto Limon worth visiting on a cruise? Honest guide for passengers — rainforest wildlife, sloths, canals vs beach-only expectations.",
+     "Is Puerto Limon worth visiting on a cruise? Honest guide for passengers  -  rainforest wildlife, sloths, canals vs beach-only expectations.",
      "is Puerto Limon worth visiting cruise, Puerto Limon cruise port worth it",
      BASE_URL + "/is-puerto-limon-worth-visiting.html",
      {"@context": "https://schema.org", "@graph": [
@@ -881,7 +879,7 @@ PAGES = [
      ]}),
     ("puerto-limon-vs-puntarenas-shore-excursions.html", "vspuntarenas", "partials/hero-vs-puntarenas.html", "content/puerto-limon-vs-puntarenas-shore-excursions.html", "rainforest-wildlife.png",
      "Puerto Limon vs Puntarenas Shore Excursions | Costa Rica Cruise Ports",
-     "Compare Puerto Limon vs Puntarenas shore excursions — Caribbean rainforest wildlife vs Pacific cloud forest for Costa Rica cruise passengers.",
+     "Compare Puerto Limon vs Puntarenas shore excursions  -  Caribbean rainforest wildlife vs Pacific cloud forest for Costa Rica cruise passengers.",
      "Puerto Limon vs Puntarenas shore excursions, Puerto Limon or Puntarenas cruise",
      BASE_URL + "/puerto-limon-vs-puntarenas-shore-excursions.html",
      {"@context": "https://schema.org", "@type": "TouristInformationCenter", "name": "Puerto Limon vs Puntarenas Shore Excursions", "url": BASE_URL + "/puerto-limon-vs-puntarenas-shore-excursions.html"}),
@@ -922,4 +920,4 @@ sitemap += "</urlset>\n"
 }
 ''')
 
-print("Shells, sitemap, robots, wrangler written — DONE")
+print("Shells, sitemap, robots, wrangler written  -  DONE")

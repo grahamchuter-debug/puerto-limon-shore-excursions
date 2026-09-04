@@ -1,7 +1,5 @@
-# Image Attribution
+# Image attribution — Puerto Limon
 
-Images downloaded from [Unsplash](https://unsplash.com) under the [Unsplash License](https://unsplash.com/license).
-
-Runtime serving uses local files in `images/` only — no hotlinked CDN images.
-
-Themes: Costa Rica rainforest, sloths, wildlife, jungle canals, and tropical nature.
+Local image files sourced from Unsplash (Unsplash License) or destination-owned assets.
+Phase 3B remediated within-site and cross-site hash collisions for differently labelled experiences.
+Do not hotlink Unsplash at runtime.
