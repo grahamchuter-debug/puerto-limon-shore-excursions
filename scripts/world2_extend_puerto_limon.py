@@ -353,7 +353,7 @@ def content_legal(kind: str) -> str:
   <div class="concierge-panel mb-8">
     <p class="text-white/90 mb-3">Concierge email:</p>
     <p class="text-xl font-semibold"><a class="text-white underline" href="mailto:hello@puertolimonshoreexcursion.com">hello@puertolimonshoreexcursion.com</a></p>
-    <p class="text-white/80 text-sm mt-3">Messages to this address are forwarded to our operations inbox.</p>
+    <p class="text-white/80 text-sm mt-3">Your message will be sent to our planning team.</p>
   </div>
   <p class="text-gray-600">This is a planning guide, not a booking desk. For reservations, contact licensed operators directly.</p>
 </div></section>"""
@@ -520,10 +520,10 @@ def main() -> None:
     "sync:schedules": "node scripts/sync-schedules.mjs",
     "qa:schedules": "node scripts/qa-schedules.mjs",
     "build:schedules": "python3 scripts/generate_schedule_pages.py",
-    "build": "python3 scripts/build-puerto-limon-site.py && python3 scripts/world2_extend_puerto_limon.py && python3 scripts/generate_schedule_pages.py",
+    "build": "python3 scripts/build-puerto-limon-site.py && python3 scripts/world2_extend_puerto_limon.py && python3 scripts/generate_schedule_pages.py && python3 scripts/assemble-puerto-limon-pages.py",
     "build:all": "npm run sync:schedules && npm run qa:schedules && npm run build",
-    "deploy": "wrangler deploy",
-    "preview": "python3 -m http.server 8904"
+    "deploy": "npm run build && wrangler pages deploy dist --project-name=puerto-limon-shore-excursions --branch=main --commit-dirty=true",
+    "preview": "python3 -m http.server 8904 --directory dist"
   },
   "devDependencies": { "wrangler": "^4.94.0" }
 }
