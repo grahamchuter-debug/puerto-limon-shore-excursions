@@ -1,6 +1,6 @@
 {
   "portSlug": "puerto-limon",
-  "destinationName": "Puerto Limón",
+  "destinationName": "Puerto Lim\u00f3n",
   "domain": "https://puertolimonshoreexcursion.com",
   "siteName": "Puerto Limon Shore Excursion",
   "localOutput": "data/generated/puerto-limon-schedules.json",
@@ -9,14 +9,14 @@
   "oneDayPath": "one-day-in-puerto-limon-from-a-cruise-ship.html",
   "fontsCss": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap",
   "expectedTotals": {
-    "total": 107,
+    "total": 126,
     "byYear": {
       "2026": 25,
       "2027": 82,
-      "2028": 0
+      "2028": 19
     }
   },
-  "hubIntro": "Find your ship and date for Puerto Limón, then choose rainforest canals, wildlife-focused nature days or cultural stops. Sightings vary  -  plan for the habitat, not guaranteed animals.",
+  "hubIntro": "Find your ship and date for Puerto Lim\u00f3n, then choose rainforest canals, wildlife-focused nature days or cultural stops. Sightings vary  -  plan for the habitat, not guaranteed animals.",
   "authoritySource": "../caribbean-shore-excursions/data/imported-schedules/puerto-limon.json",
   "scheduleHubPath": "ship-schedule",
   "notes": "GENERATED FROM CARIBBEAN AUTHORITY - DO NOT MANUALLY EDIT schedule output files."

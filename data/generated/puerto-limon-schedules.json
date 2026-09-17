@@ -2,16 +2,17 @@
   "_comment": "GENERATED FROM CARIBBEAN AUTHORITY — DO NOT MANUALLY EDIT. Run npm run sync:schedules",
   "port": "puerto-limon",
   "portDisplayName": "Puerto Limón",
-  "syncedAt": "2026-09-04T15:43:41.215Z",
+  "syncedAt": "2026-09-17T19:24:39.410Z",
   "sourceFile": "../caribbean-shore-excursions/data/imported-schedules/puerto-limon.json",
   "source": "caribbean-shore-excursions imported schedules",
   "filter": "authority file puerto-limon.json (port-specific import)",
-  "callCount": 107,
+  "callCount": 126,
   "integrity": {
-    "total": 107,
+    "total": 126,
     "byYear": {
       "2026": 25,
-      "2027": 82
+      "2027": 82,
+      "2028": 19
     },
     "byMonth": {
       "2026-10": 2,
@@ -23,23 +24,30 @@
       "2027-04": 7,
       "2027-10": 2,
       "2027-11": 11,
-      "2027-12": 18
+      "2027-12": 18,
+      "2028-01": 7,
+      "2028-02": 3,
+      "2028-03": 5,
+      "2028-04": 2,
+      "2028-12": 2
     },
     "firstDate": "2026-10-26",
-    "lastDate": "2027-12-30",
-    "uniqueShips": 30,
-    "cruiseLines": 7,
-    "populatedMonths": 10,
+    "lastDate": "2028-12-19",
+    "uniqueShips": 33,
+    "cruiseLines": 9,
+    "populatedMonths": 15,
     "duplicateFingerprints": 0,
-    "has2028": false
+    "has2028": true
   },
   "cruiseLineList": [
     "Azamara",
     "Carnival Cruise Line",
+    "Holland America Line",
     "MSC Cruises",
     "Norwegian Cruise Line",
     "Oceania Cruises",
     "Princess Cruises",
+    "Regent Seven Seas",
     "Verify with cruise line"
   ],
   "shipList": [
@@ -67,11 +75,14 @@
     "Norwegian Gem",
     "Norwegian Jewel",
     "Norwegian Sun",
+    "Oceania Aurelia",
     "Oceania Marina",
+    "Oosterdam",
     "Seven Seas Grandeur",
     "Seven Seas Mariner",
     "Seven Seas Prestige",
     "Seven Seas Splendor",
+    "Seven Seas Voyager",
     "Zuiderdam"
   ],
   "populatedMonthList": [
@@ -84,7 +95,12 @@
     "2027-04",
     "2027-10",
     "2027-11",
-    "2027-12"
+    "2027-12",
+    "2028-01",
+    "2028-02",
+    "2028-03",
+    "2028-04",
+    "2028-12"
   ],
   "calls": [
     {
@@ -872,21 +888,21 @@
     },
     {
       "date": "2027-11-29",
-      "ship": "Mein Schiff 3",
-      "cruiseLine": "Verify with cruise line",
-      "arrival": "07:00",
-      "departure": "17:00",
-      "timeInPort": "10h",
-      "passengers": "2,506 to 2,700"
-    },
-    {
-      "date": "2027-11-29",
       "ship": "Crystal Symphony",
       "cruiseLine": "Verify with cruise line",
       "arrival": "08:00",
       "departure": "18:00",
       "timeInPort": "10h",
       "passengers": "904 to 1,040"
+    },
+    {
+      "date": "2027-11-29",
+      "ship": "Mein Schiff 3",
+      "cruiseLine": "Verify with cruise line",
+      "arrival": "07:00",
+      "departure": "17:00",
+      "timeInPort": "10h",
+      "passengers": "2,506 to 2,700"
     },
     {
       "date": "2027-12-06",
@@ -935,15 +951,6 @@
     },
     {
       "date": "2027-12-10",
-      "ship": "Caribbean Princess",
-      "cruiseLine": "Princess Cruises",
-      "arrival": "07:00",
-      "departure": "18:00",
-      "timeInPort": "11h",
-      "passengers": "3,138 to 3,766"
-    },
-    {
-      "date": "2027-12-10",
       "ship": "AIDAluna",
       "cruiseLine": "Verify with cruise line",
       "arrival": "08:00",
@@ -952,13 +959,13 @@
       "passengers": "2,050 to 2,500"
     },
     {
-      "date": "2027-12-13",
-      "ship": "Mein Schiff 3",
-      "cruiseLine": "Verify with cruise line",
+      "date": "2027-12-10",
+      "ship": "Caribbean Princess",
+      "cruiseLine": "Princess Cruises",
       "arrival": "07:00",
-      "departure": "17:00",
-      "timeInPort": "10h",
-      "passengers": "2,506 to 2,700"
+      "departure": "18:00",
+      "timeInPort": "11h",
+      "passengers": "3,138 to 3,766"
     },
     {
       "date": "2027-12-13",
@@ -968,6 +975,15 @@
       "departure": "18:00",
       "timeInPort": "10h",
       "passengers": "1,090 to 1,254"
+    },
+    {
+      "date": "2027-12-13",
+      "ship": "Mein Schiff 3",
+      "cruiseLine": "Verify with cruise line",
+      "arrival": "07:00",
+      "departure": "17:00",
+      "timeInPort": "10h",
+      "passengers": "2,506 to 2,700"
     },
     {
       "date": "2027-12-15",
@@ -1049,6 +1065,177 @@
       "departure": "17:00",
       "timeInPort": "9h",
       "passengers": "754 to 829"
+    },
+    {
+      "date": "2028-01-07",
+      "ship": "Carnival Sunshine",
+      "cruiseLine": "Carnival Cruise Line",
+      "arrival": "11:00",
+      "departure": "19:30",
+      "timeInPort": "8h 30m",
+      "passengers": null
+    },
+    {
+      "date": "2028-01-08",
+      "ship": "Seven Seas Voyager",
+      "cruiseLine": "Regent Seven Seas",
+      "arrival": "08:30",
+      "departure": "17:00",
+      "timeInPort": "8h 30m",
+      "passengers": null
+    },
+    {
+      "date": "2028-01-10",
+      "ship": "Oosterdam",
+      "cruiseLine": "Holland America Line",
+      "arrival": "07:30",
+      "departure": "16:30",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-01-13",
+      "ship": "Oceania Marina",
+      "cruiseLine": "Oceania Cruises",
+      "arrival": "09:00",
+      "departure": "19:00",
+      "timeInPort": "10h",
+      "passengers": null
+    },
+    {
+      "date": "2028-01-19",
+      "ship": "Seven Seas Voyager",
+      "cruiseLine": "Regent Seven Seas",
+      "arrival": "07:00",
+      "departure": "16:00",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-01-24",
+      "ship": "Oceania Aurelia",
+      "cruiseLine": "Oceania Cruises",
+      "arrival": "07:00",
+      "departure": "16:00",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-01-31",
+      "ship": "Oosterdam",
+      "cruiseLine": "Holland America Line",
+      "arrival": "07:30",
+      "departure": "16:30",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-02-18",
+      "ship": "Carnival Sunshine",
+      "cruiseLine": "Carnival Cruise Line",
+      "arrival": "11:00",
+      "departure": "19:30",
+      "timeInPort": "8h 30m",
+      "passengers": null
+    },
+    {
+      "date": "2028-02-21",
+      "ship": "Oosterdam",
+      "cruiseLine": "Holland America Line",
+      "arrival": "07:30",
+      "departure": "16:30",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-02-29",
+      "ship": "Carnival Spirit",
+      "cruiseLine": "Carnival Cruise Line",
+      "arrival": "11:00",
+      "departure": "19:00",
+      "timeInPort": "8h",
+      "passengers": null
+    },
+    {
+      "date": "2028-03-12",
+      "ship": "Seven Seas Prestige",
+      "cruiseLine": "Regent Seven Seas",
+      "arrival": "08:00",
+      "departure": "17:00",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-03-13",
+      "ship": "Oosterdam",
+      "cruiseLine": "Holland America Line",
+      "arrival": "07:30",
+      "departure": "16:30",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-03-18",
+      "ship": "Oceania Marina",
+      "cruiseLine": "Oceania Cruises",
+      "arrival": "07:00",
+      "departure": "17:00",
+      "timeInPort": "10h",
+      "passengers": null
+    },
+    {
+      "date": "2028-03-28",
+      "ship": "Carnival Spirit",
+      "cruiseLine": "Carnival Cruise Line",
+      "arrival": "11:00",
+      "departure": "19:00",
+      "timeInPort": "8h",
+      "passengers": null
+    },
+    {
+      "date": "2028-03-31",
+      "ship": "Carnival Sunshine",
+      "cruiseLine": "Carnival Cruise Line",
+      "arrival": "11:00",
+      "departure": "19:30",
+      "timeInPort": "8h 30m",
+      "passengers": null
+    },
+    {
+      "date": "2028-04-03",
+      "ship": "Oosterdam",
+      "cruiseLine": "Holland America Line",
+      "arrival": "07:30",
+      "departure": "16:30",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-04-13",
+      "ship": "Carnival Spirit",
+      "cruiseLine": "Carnival Cruise Line",
+      "arrival": "07:00",
+      "departure": "15:00",
+      "timeInPort": "8h",
+      "passengers": null
+    },
+    {
+      "date": "2028-12-14",
+      "ship": "Seven Seas Prestige",
+      "cruiseLine": "Regent Seven Seas",
+      "arrival": "08:00",
+      "departure": "17:00",
+      "timeInPort": "9h",
+      "passengers": null
+    },
+    {
+      "date": "2028-12-19",
+      "ship": "Seven Seas Grandeur",
+      "cruiseLine": "Regent Seven Seas",
+      "arrival": "08:00",
+      "departure": "17:00",
+      "timeInPort": "9h",
+      "passengers": null
     }
   ]
 }
